@@ -5052,5 +5052,1001 @@
     "text": "GCS is eye 4, verbal 5, motor 6, ranging from 3 to 15. Report the components, treat 8 or less as severe, and remember that motor is the most useful part."
    }
   ]
+ },
+ {
+  "id": "fc-id-01",
+  "palette": 0,
+  "caption": "Flashcard ID-01 (Infectious Disease): What is the most commonly affected heart valve in injection drug users with endocarditis? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 INFECTIOUS DISEASE",
+    "title": "What is the most commonly affected heart valve in injection drug users with endocarditis?",
+    "sub": "Card ID-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 ID-01",
+    "title": "Answer",
+    "text": "The tricuspid valve",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Why",
+      "Injected bacteria enter the veins and reach the right heart first"
+     ],
+     [
+      "Usual bug",
+      "Staphylococcus aureus is the most common cause"
+     ],
+     [
+      "Clue",
+      "Septic pulmonary emboli, so fever with cavitating lung nodules"
+     ],
+     [
+      "Exam",
+      "Murmur may be soft or absent"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-id-02",
+  "palette": 1,
+  "caption": "Flashcard ID-02 (Infectious Disease): What is the most common cause of bacterial meningitis in adults? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 INFECTIOUS DISEASE",
+    "title": "What is the most common cause of bacterial meningitis in adults?",
+    "sub": "Card ID-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 ID-02",
+    "title": "Answer",
+    "text": "Streptococcus pneumoniae",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Next",
+      "Neisseria meningitidis is the other classic cause"
+     ],
+     [
+      "Neonates",
+      "Group B strep and E. coli"
+     ],
+     [
+      "Age over 50",
+      "Add Listeria to empiric coverage"
+     ],
+     [
+      "ED rule",
+      "Do not delay antibiotics for imaging or LP"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-id-03",
+  "palette": 2,
+  "caption": "Flashcard ID-03 (Infectious Disease): What is the most common cause of community acquired pneumonia? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 INFECTIOUS DISEASE",
+    "title": "What is the most common cause of community acquired pneumonia?",
+    "sub": "Card ID-03 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 ID-03",
+    "title": "Answer",
+    "text": "Streptococcus pneumoniae",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Look for",
+      "Lobar consolidation, rusty sputum, abrupt fever"
+     ],
+     [
+      "Atypicals",
+      "Mycoplasma, Legionella, Chlamydophila"
+     ],
+     [
+      "Legionella clue",
+      "GI symptoms, hyponatremia, contaminated water exposure"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-gi-01",
+  "palette": 3,
+  "caption": "Flashcard GI-01 (Gastroenterology): What is the most common cause of acute pancreatitis in the United States? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 GASTROENTEROLOGY",
+    "title": "What is the most common cause of acute pancreatitis in the United States?",
+    "sub": "Card GI-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 GI-01",
+    "title": "Answer",
+    "text": "Gallstones",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Second",
+      "Alcohol is the next most common cause"
+     ],
+     [
+      "Third",
+      "Hypertriglyceridemia, especially above 1000 mg/dL"
+     ],
+     [
+      "Clue",
+      "Epigastric pain radiating to the back with elevated lipase"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-gi-02",
+  "palette": 4,
+  "caption": "Flashcard GI-02 (Gastroenterology): What is the most common cause of small bowel obstruction in adults? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 GASTROENTEROLOGY",
+    "title": "What is the most common cause of small bowel obstruction in adults?",
+    "sub": "Card GI-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 GI-02",
+    "title": "Answer",
+    "text": "Adhesions from prior abdominal surgery",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Next",
+      "Hernias and malignancy"
+     ],
+     [
+      "Exam",
+      "Colicky pain, vomiting, distension, obstipation"
+     ],
+     [
+      "ED must not miss",
+      "Strangulation: fever, severe pain, peritonitis, elevated lactate"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-gi-03",
+  "palette": 5,
+  "caption": "Flashcard GI-03 (Gastroenterology): Where do colonic diverticula most commonly occur? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 GASTROENTEROLOGY",
+    "title": "Where do colonic diverticula most commonly occur?",
+    "sub": "Card GI-03 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 GI-03",
+    "title": "Answer",
+    "text": "The sigmoid colon",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Why",
+      "The sigmoid has the highest intraluminal pressure"
+     ],
+     [
+      "Typical",
+      "Left lower quadrant pain with diverticulitis"
+     ],
+     [
+      "Bleeding",
+      "Painless hematochezia can occur from diverticulosis"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-en-01",
+  "palette": 0,
+  "caption": "Flashcard EN-01 (Endocrine): What is the most common cause of Cushing syndrome overall? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 ENDOCRINE",
+    "title": "What is the most common cause of Cushing syndrome overall?",
+    "sub": "Card EN-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 EN-01",
+    "title": "Answer",
+    "text": "Exogenous glucocorticoids",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Endogenous",
+      "ACTH producing pituitary adenoma (Cushing disease) is the most common"
+     ],
+     [
+      "Signs",
+      "Central obesity, moon facies, purple striae, proximal weakness"
+     ],
+     [
+      "Lab clue",
+      "Hyperglycemia, hypertension, hypokalemia"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-en-02",
+  "palette": 1,
+  "caption": "Flashcard EN-02 (Endocrine): What is the most common cause of hyperthyroidism? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 ENDOCRINE",
+    "title": "What is the most common cause of hyperthyroidism?",
+    "sub": "Card EN-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 EN-02",
+    "title": "Answer",
+    "text": "Graves disease",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Mechanism",
+      "Antibodies stimulate the TSH receptor"
+     ],
+     [
+      "Signs",
+      "Diffuse goiter, exophthalmos, pretibial myxedema"
+     ],
+     [
+      "ED danger",
+      "Thyroid storm: fever, tachycardia, altered mental status"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-de-01",
+  "palette": 2,
+  "caption": "Flashcard DE-01 (Dermatology): Which blistering disease classically has a positive Nikolsky sign? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 DERMATOLOGY",
+    "title": "Which blistering disease classically has a positive Nikolsky sign?",
+    "sub": "Card DE-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 DE-01",
+    "title": "Answer",
+    "text": "Pemphigus vulgaris",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Mechanism",
+      "IgG antibodies against desmoglein 3 cause acantholysis"
+     ],
+     [
+      "Look",
+      "Flaccid blisters and painful oral erosions"
+     ],
+     [
+      "Also positive",
+      "SJS and TEN, and staphylococcal scalded skin syndrome"
+     ],
+     [
+      "Versus",
+      "Bullous pemphigoid has tense blisters and is subepidermal"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-ne-01",
+  "palette": 3,
+  "caption": "Flashcard NE-01 (Neurology): What is the most common cause of nontraumatic subarachnoid hemorrhage? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 NEUROLOGY",
+    "title": "What is the most common cause of nontraumatic subarachnoid hemorrhage?",
+    "sub": "Card NE-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 NE-01",
+    "title": "Answer",
+    "text": "A ruptured saccular (berry) aneurysm",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Clue",
+      "Sudden thunderclap headache, the worst of their life"
+     ],
+     [
+      "First test",
+      "Noncontrast head CT, best in the first 6 hours"
+     ],
+     [
+      "If CT is negative",
+      "Consider lumbar puncture for xanthochromia or CT angiography"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-ne-02",
+  "palette": 4,
+  "caption": "Flashcard NE-02 (Neurology): Which cerebral artery is most commonly involved in ischemic stroke? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 NEUROLOGY",
+    "title": "Which cerebral artery is most commonly involved in ischemic stroke?",
+    "sub": "Card NE-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 NE-02",
+    "title": "Answer",
+    "text": "The middle cerebral artery",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Findings",
+      "Contralateral face and arm weakness more than leg"
+     ],
+     [
+      "Dominant side",
+      "Aphasia"
+     ],
+     [
+      "Nondominant side",
+      "Neglect"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-re-01",
+  "palette": 5,
+  "caption": "Flashcard RE-01 (Renal): What is the most common cause of nephrotic syndrome in children? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 RENAL",
+    "title": "What is the most common cause of nephrotic syndrome in children?",
+    "sub": "Card RE-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 RE-01",
+    "title": "Answer",
+    "text": "Minimal change disease",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Biopsy",
+      "Normal on light microscopy, foot process effacement on electron microscopy"
+     ],
+     [
+      "Treatment",
+      "Usually responds to corticosteroids"
+     ],
+     [
+      "Rule",
+      "Heavy proteinuria, hypoalbuminemia, edema, hyperlipidemia"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-re-02",
+  "palette": 0,
+  "caption": "Flashcard RE-02 (Renal): What is the most common type of kidney stone? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 RENAL",
+    "title": "What is the most common type of kidney stone?",
+    "sub": "Card RE-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 RE-02",
+    "title": "Answer",
+    "text": "Calcium oxalate",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Imaging",
+      "Visible on CT and often on plain film"
+     ],
+     [
+      "Uric acid",
+      "Radiolucent on plain film"
+     ],
+     [
+      "ED must not miss",
+      "Obstruction with infection, a urologic emergency"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-he-01",
+  "palette": 1,
+  "caption": "Flashcard HE-01 (Hematology): What is the most common inherited bleeding disorder? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 HEMATOLOGY",
+    "title": "What is the most common inherited bleeding disorder?",
+    "sub": "Card HE-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 HE-01",
+    "title": "Answer",
+    "text": "Von Willebrand disease",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Problem",
+      "Low or dysfunctional von Willebrand factor"
+     ],
+     [
+      "Pattern",
+      "Mucosal bleeding, epistaxis, heavy menses"
+     ],
+     [
+      "Labs",
+      "Prolonged bleeding time, PTT can be prolonged"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-he-02",
+  "palette": 2,
+  "caption": "Flashcard HE-02 (Hematology): What is the most common cause of anemia worldwide? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 HEMATOLOGY",
+    "title": "What is the most common cause of anemia worldwide?",
+    "sub": "Card HE-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 HE-02",
+    "title": "Answer",
+    "text": "Iron deficiency",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Labs",
+      "Low MCV, low ferritin, high TIBC"
+     ],
+     [
+      "Adults",
+      "Look for blood loss, including GI sources"
+     ],
+     [
+      "Smear",
+      "Microcytic, hypochromic cells"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-pu-01",
+  "palette": 3,
+  "caption": "Flashcard PU-01 (Pulmonology): Which lung cancer is classically associated with hypercalcemia from PTHrP? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 PULMONOLOGY",
+    "title": "Which lung cancer is classically associated with hypercalcemia from PTHrP?",
+    "sub": "Card PU-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 PU-01",
+    "title": "Answer",
+    "text": "Squamous cell carcinoma",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Location",
+      "Central tumors, often cavitating"
+     ],
+     [
+      "Small cell",
+      "SIADH and ACTH production"
+     ],
+     [
+      "ED point",
+      "Treat symptomatic hypercalcemia with fluids first"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-cv-01",
+  "palette": 4,
+  "caption": "Flashcard CV-01 (Cardiology): What are the three components of Beck triad in cardiac tamponade? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 CARDIOLOGY",
+    "title": "What are the three components of Beck triad in cardiac tamponade?",
+    "sub": "Card CV-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 CV-01",
+    "title": "Answer",
+    "text": "Hypotension, JVD, and muffled heart sounds",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Cause",
+      "Fluid in the pericardium limits ventricular filling"
+     ],
+     [
+      "Bedside",
+      "Pericardial effusion on ultrasound with right ventricular collapse"
+     ],
+     [
+      "Treat",
+      "Pericardiocentesis or surgical drainage"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-cv-02",
+  "palette": 5,
+  "caption": "Flashcard CV-02 (Cardiology): What is the earliest ECG change of hyperkalemia? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 CARDIOLOGY",
+    "title": "What is the earliest ECG change of hyperkalemia?",
+    "sub": "Card CV-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 CV-02",
+    "title": "Answer",
+    "text": "Peaked T waves",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Next",
+      "PR prolongation and P wave flattening, then QRS widening"
+     ],
+     [
+      "Worst",
+      "Sine wave and ventricular fibrillation"
+     ],
+     [
+      "First step",
+      "Give calcium for membrane stabilization"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-to-01",
+  "palette": 0,
+  "caption": "Flashcard TO-01 (Toxicology): What is the antidote for acetaminophen toxicity? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 TOXICOLOGY",
+    "title": "What is the antidote for acetaminophen toxicity?",
+    "sub": "Card TO-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 TO-01",
+    "title": "Answer",
+    "text": "N-acetylcysteine",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Mechanism",
+      "Replenishes glutathione to detoxify NAPQI"
+     ],
+     [
+      "Timing",
+      "Most effective within 8 hours of ingestion"
+     ],
+     [
+      "Tool",
+      "Use the Rumack Matthew nomogram for a single acute ingestion"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-ob-01",
+  "palette": 1,
+  "caption": "Flashcard OB-01 (Ob/Gyn): What is the most common site of ectopic pregnancy? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 OB/GYN",
+    "title": "What is the most common site of ectopic pregnancy?",
+    "sub": "Card OB-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 OB-01",
+    "title": "Answer",
+    "text": "The ampulla of the fallopian tube",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "How common",
+      "About 70 percent of tubal ectopics"
+     ],
+     [
+      "Next",
+      "Isthmus and fimbria"
+     ],
+     [
+      "ED rule",
+      "Positive pregnancy test with pain or bleeding needs an ultrasound to localize it"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-ob-02",
+  "palette": 2,
+  "caption": "Flashcard OB-02 (Ob/Gyn): What is the earliest sign of magnesium sulfate toxicity, and what is the antidote? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 OB/GYN",
+    "title": "What is the earliest sign of magnesium sulfate toxicity, and what is the antidote?",
+    "sub": "Card OB-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 OB-02",
+    "title": "Answer",
+    "text": "Loss of deep tendon reflexes, and calcium gluconate",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Next",
+      "Respiratory depression and then cardiac arrest"
+     ],
+     [
+      "Use",
+      "Seizure prevention in severe preeclampsia and eclampsia"
+     ],
+     [
+      "Monitor",
+      "Reflexes, respiratory rate, and urine output"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-pe-01",
+  "palette": 3,
+  "caption": "Flashcard PE-01 (Pediatrics): What is the most common cause of bronchiolitis? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 PEDIATRICS",
+    "title": "What is the most common cause of bronchiolitis?",
+    "sub": "Card PE-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 PE-01",
+    "title": "Answer",
+    "text": "Respiratory syncytial virus (RSV)",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Age",
+      "Typically under 2 years"
+     ],
+     [
+      "Signs",
+      "Wheezing, crackles, nasal flaring, and retractions"
+     ],
+     [
+      "Treat",
+      "Supportive: suction, oxygen, hydration"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-or-01",
+  "palette": 4,
+  "caption": "Flashcard OR-01 (Orthopedics): Which carpal bone is most commonly fractured, and what is the major complication? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 ORTHOPEDICS",
+    "title": "Which carpal bone is most commonly fractured, and what is the major complication?",
+    "sub": "Card OR-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 OR-01",
+    "title": "Answer",
+    "text": "The scaphoid, with avascular necrosis of the proximal pole",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Exam",
+      "Anatomical snuffbox tenderness after a fall on an outstretched hand"
+     ],
+     [
+      "Why AVN",
+      "Blood supply enters distally and flows retrograde"
+     ],
+     [
+      "Pearl",
+      "X-rays can be negative early, so splint and reassess"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-ps-01",
+  "palette": 5,
+  "caption": "Flashcard PS-01 (Psychiatry): What is the first line treatment for alcohol withdrawal? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 PSYCHIATRY",
+    "title": "What is the first line treatment for alcohol withdrawal?",
+    "sub": "Card PS-01 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 PS-01",
+    "title": "Answer",
+    "text": "Benzodiazepines",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Why",
+      "They replace the lost GABA effect of alcohol"
+     ],
+     [
+      "Timing",
+      "Symptoms start within 6 to 24 hours, delirium tremens at 48 to 96 hours"
+     ],
+     [
+      "Also give",
+      "Thiamine before glucose"
+     ]
+    ]
+   }
+  ]
  }
 ]
