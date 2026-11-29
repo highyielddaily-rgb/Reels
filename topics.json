@@ -303,9 +303,9 @@
     "sub": "Classic site of tenderness in appendicitis.",
     "caption": "McBurney point: one third from the ASIS to the umbilicus. Classic site of tenderness in appendicitis.\n\nFind it: Draw a line from the right ASIS to the umbilicus and go one third of the way\nPositive: Focal tenderness there suggests appendicitis\nPearl: Pain often starts around the umbilicus, then migrates to the RLQ\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 3,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null,
+    "posted": true,
+    "media_id": "18105435926391156",
+    "posted_at": "2026-11-29",
     "points": [
       [
         "Find it",
@@ -319,7 +319,8 @@
         "Pearl",
         "Pain often starts around the umbilicus, then migrates to the RLQ"
       ]
-    ]
+    ],
+    "posted_slot": "1130"
   },
   {
     "id": "rovsing",
