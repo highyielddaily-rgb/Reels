@@ -273,9 +273,9 @@
     "sub": "Think acute cholecystitis.",
     "caption": "Murphy sign: pain stops inspiration during RUQ palpation. Think acute cholecystitis.\n\nHow: Press under the right costal margin and ask for a deep breath\nPositive: The patient stops breathing in because of pain\nWhy: The inflamed gallbladder hits your fingers as the diaphragm drops\nNext: RUQ ultrasound\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 2,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null,
+    "posted": true,
+    "media_id": "17955314226344407",
+    "posted_at": "2026-11-29",
     "points": [
       [
         "How",
@@ -293,7 +293,8 @@
         "Next",
         "RUQ ultrasound"
       ]
-    ]
+    ],
+    "posted_slot": "1000"
   },
   {
     "id": "mcburney",
