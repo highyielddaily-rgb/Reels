@@ -383,9 +383,10 @@
     "sub": "Give hydrocortisone and fluids. Do not wait for labs.",
     "caption": "Adrenal crisis presents with shock, hyponatremia, hyperkalemia, hypoglycemia, and often abdominal pain and vomiting. Think of it in patients on chronic steroids who miss doses or become acutely ill. Treat early with IV hydrocortisone and fluids, and look for the trigger.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 1,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18125489041986446",
+    "posted_at": "2026-11-30",
+    "posted_slot": "0830"
   },
   {
     "id": "dka",
