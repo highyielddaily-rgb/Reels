@@ -395,9 +395,10 @@
     "sub": "Replace potassium first.",
     "caption": "In DKA, total body potassium is low even if the serum level looks normal, because acidosis and insulin deficiency shift it out of cells. Insulin pushes potassium back in and can drop it dangerously. If potassium is below 3.3, replace it before starting insulin.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 2,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18142052182724502",
+    "posted_at": "2026-11-30",
+    "posted_slot": "1000"
   },
   {
     "id": "nexus",
