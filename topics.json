@@ -431,9 +431,10 @@
     "sub": "Glucagon is the classic first line antidote.",
     "caption": "Beta blocker overdose causes bradycardia, hypotension, and sometimes hypoglycemia, especially in children. Glucagon raises cAMP by bypassing the blocked beta receptor. Other tools include IV fluids, atropine, calcium, vasopressors, and high dose insulin with glucose for refractory shock.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 2,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18347958574287288",
+    "posted_at": "2026-11-30",
+    "posted_slot": "1700"
   },
   {
     "id": "ccbtox",
