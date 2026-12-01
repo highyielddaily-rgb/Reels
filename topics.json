@@ -491,9 +491,10 @@
     "sub": "Treat with methylene blue.",
     "caption": "Methemoglobinemia happens when hemoglobin iron is oxidized and cannot carry oxygen. Triggers include benzocaine, dapsone, and nitrites. Clues are cyanosis that does not improve with oxygen and chocolate brown blood. Methylene blue is the antidote, but use caution in G6PD deficiency because it can cause hemolysis.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 1,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18655103632027978",
+    "posted_at": "2026-12-01",
+    "posted_slot": "1700"
   },
   {
     "id": "asa",
