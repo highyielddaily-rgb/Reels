@@ -575,9 +575,9 @@
     "sub": "Subdural is crescent shaped from bridging veins.",
     "caption": "Epidural hematoma: lens shaped, middle meningeal artery, lucid interval. Subdural is crescent shaped from bridging veins.\n\nCause: Temporal bone fracture tears the middle meningeal artery\nCT: Biconvex lens that does not cross sutures\nCourse: Brief lucid interval, then rapid decline\nTreat: Neurosurgery for evacuation\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 2,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null,
+    "posted": true,
+    "media_id": "17956736934279995",
+    "posted_at": "2026-12-03",
     "points": [
       [
         "Cause",
@@ -595,7 +595,8 @@
         "Treat",
         "Neurosurgery for evacuation"
       ]
-    ]
+    ],
+    "posted_slot": "0700"
   },
   {
     "id": "dissection",
