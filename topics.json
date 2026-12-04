@@ -653,9 +653,10 @@
     "sub": "Use procainamide or cardiovert.",
     "caption": "In Wolff Parkinson White with atrial fibrillation, you see an irregular wide complex tachycardia. AV nodal blockers such as adenosine, beta blockers, calcium channel blockers, and digoxin can push more impulses down the accessory pathway and trigger ventricular fibrillation. Use procainamide, or synchronized cardioversion if unstable.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 1,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18023006141953981",
+    "posted_at": "2026-12-04",
+    "posted_slot": "0700"
   },
   {
     "id": "pericarditis",
