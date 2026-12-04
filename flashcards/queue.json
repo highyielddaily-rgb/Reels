@@ -79,9 +79,9 @@
       "https://raw.githubusercontent.com/highyielddaily-rgb/Reels/main/carousels/fc-en-01/fc-en-01-2.jpg",
       "https://raw.githubusercontent.com/highyielddaily-rgb/Reels/main/carousels/fc-en-01/fc-en-01-3.jpg"
     ],
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18011228075822153",
+    "posted_at": "2026-12-04"
   },
   {
     "id": "fc-en-02",
