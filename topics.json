@@ -923,9 +923,10 @@
     "sub": "Below 1.1 points to peritoneal disease.",
     "caption": "SAAG is serum albumin minus ascitic fluid albumin. A value of 1.1 g/dL or more means the ascites comes from portal hypertension: cirrhosis, heart failure, Budd Chiari. Below 1.1 suggests peritoneal causes such as carcinomatosis, TB peritonitis, or pancreatic ascites.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 0,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18085342352349272",
+    "posted_at": "2026-12-07",
+    "posted_slot": "1400"
   },
   {
     "id": "reynolds",
