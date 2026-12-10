@@ -1091,9 +1091,10 @@
     "sub": "Treat with IV fluids and check potassium.",
     "caption": "Rhabdomyolysis shows markedly elevated CK, usually above 5 times normal. The dipstick is positive for blood from myoglobin while microscopy shows few red cells. Give IV fluids and watch for hyperkalemia, AKI, and compartment syndrome.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 2,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18439758439149007",
+    "posted_at": "2026-12-10",
+    "posted_slot": "0700"
   },
   {
     "id": "hypokmg",
