@@ -1260,5 +1260,575 @@
     "posted": false,
     "media_id": null,
     "posted_at": null
+  },
+  {
+    "id": "brugada",
+    "tag": "CARDIOLOGY",
+    "line": "Brugada pattern: coved ST elevation in the right precordial leads, then a negative T wave.",
+    "sub": "Fever can unmask it.",
+    "caption": "Brugada type 1 is coved ST elevation in the right precordial leads (V1 to V3) followed by a negative T wave. Fever is an important trigger, and sodium channel blockers like ajmaline, procainamide, and flecainide can unmask it. An ICD is considered after cardiac arrest, or with a spontaneous type 1 pattern plus syncope.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "sgarbossa",
+    "tag": "CARDIOLOGY",
+    "line": "Sgarbossa criteria: finding STEMI in a left bundle branch block.",
+    "sub": "A score of 3 or more is specific for MI.",
+    "points": [
+      [
+        "Concordant STE",
+        "Over 1 mm with a positive QRS = 5 points"
+      ],
+      [
+        "Concordant STD",
+        "Over 1 mm in V1 to V3 = 3 points"
+      ],
+      [
+        "Discordant STE",
+        "Over 5 mm with a negative QRS = 2 points"
+      ],
+      [
+        "Score 3 or more",
+        "Specific for MI, not sensitive"
+      ]
+    ],
+    "caption": "Sgarbossa criteria help find MI when LBBB hides it.\n\nConcordant ST elevation: ST elevation over 1 mm in leads with a positive QRS = 5 points\nConcordant ST depression: over 1 mm in V1 to V3 = 3 points\nExcessive discordance: ST elevation over 5 mm in leads with a negative QRS = 2 points\nScore 3 or more: about 90% specific, but not sensitive. The Smith modified rule uses discordant ST elevation of 25% or more of the preceding S wave depth.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "dewinter",
+    "tag": "CARDIOLOGY",
+    "line": "de Winter T waves: upsloping ST depression with tall, symmetric T waves.",
+    "sub": "A STEMI equivalent. Think proximal LAD.",
+    "caption": "de Winter pattern: upsloping ST depression over 1 mm at the J point in the precordial leads, followed by tall, prominent, symmetric T waves. It signifies proximal LAD occlusion and is treated as an anterior STEMI equivalent that needs immediate reperfusion.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "rvmi",
+    "tag": "CARDIOLOGY",
+    "line": "Inferior STEMI? Look for a right ventricular infarct before giving nitrates.",
+    "sub": "Get a right sided ECG.",
+    "points": [
+      [
+        "Look",
+        "ST elevation in III greater than II, and in V4R"
+      ],
+      [
+        "Avoid",
+        "Nitrates and other preload reducers"
+      ],
+      [
+        "Treat",
+        "Hypotension is treated with fluid loading"
+      ]
+    ],
+    "caption": "Suspect RV infarction in every inferior STEMI. Nitrates and other preload reducing drugs can cause severe hypotension in these patients.\n\nLook: ST elevation in III greater than II, and in V4R, the most useful right sided lead\nAvoid: Nitrates and other preload reducers\nTreat: Hypotension is treated with fluid loading\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "hyperk_tx",
+    "tag": "NEPHROLOGY",
+    "line": "Hyperkalemia with ECG changes: calcium first.",
+    "sub": "Calcium protects the heart. It does not lower potassium.",
+    "points": [
+      [
+        "Calcium",
+        "Stabilizes the heart, lasts 30 to 60 minutes, no effect on potassium"
+      ],
+      [
+        "Insulin",
+        "Regular insulin 10 units IV with dextrose"
+      ],
+      [
+        "Albuterol",
+        "10 to 20 mg"
+      ]
+    ],
+    "caption": "With ECG changes from hyperkalemia, give IV calcium first to stabilize the cardiac membrane. It lasts about 30 to 60 minutes and has no effect on the serum potassium, so shifting and removal still have to follow.\n\nCalcium: Cardiac membrane stabilization, lasts 30 to 60 minutes\nInsulin: Regular insulin 10 units IV with dextrose\nAlbuterol: 10 to 20 mg\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "perc",
+    "tag": "PULMONOLOGY",
+    "line": "PERC rule: eight boxes that can rule out PE without more testing.",
+    "sub": "Only for patients you already think are low risk.",
+    "points": [
+      [
+        "Gate",
+        "Use only if gestalt is low risk, under 15%"
+      ],
+      [
+        "Any yes fails",
+        "Age 50 or older, HR 100 or more, SpO2 under 95%, leg swelling"
+      ],
+      [
+        "Also",
+        "Hemoptysis, recent surgery or trauma, prior PE or DVT, hormone use"
+      ]
+    ],
+    "caption": "PERC applies only when your clinical gestalt says low risk (under 15%). If every box is negative, PE is safely excluded and no further testing is needed. Not for pregnancy or higher risk patients.\n\nAny yes means PERC fails: age 50 or older, HR 100 or more, SpO2 under 95% on room air, unilateral leg swelling, hemoptysis, recent surgery or trauma, prior PE or DVT, hormone use.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "gcs_scale",
+    "tag": "NEUROLOGY",
+    "line": "Glasgow Coma Scale: Eye 4, Verbal 5, Motor 6.",
+    "sub": "The best score adds up to 15.",
+    "caption": "GCS scores three things: Eye opening (best 4, spontaneous), Verbal (best 5, oriented), and Motor (best 6, obeys commands). A perfect score is 15. Always document the three parts, not just the total, and don't base acute management on the GCS alone.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "parkland",
+    "tag": "TRAUMA",
+    "line": "Parkland formula: 4 mL x kg x percent burned, half in the first 8 hours.",
+    "sub": "Count only second degree burns or deeper.",
+    "points": [
+      [
+        "Formula",
+        "4 mL x kg x percent TBSA, lactated Ringer's"
+      ],
+      [
+        "First half",
+        "Within 8 hours from the time of the burn"
+      ],
+      [
+        "Second half",
+        "Over the next 16 hours"
+      ],
+      [
+        "Count",
+        "Second degree burns or deeper only"
+      ]
+    ],
+    "caption": "Parkland: 4 mL x body weight in kg x percent TBSA burned, usually as lactated Ringer's. Give the first half within 8 hours of the burn, not from arrival, and the rest over the next 16 hours. Only second degree or deeper burns count toward the percentage.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "fomepizole",
+    "tag": "TOXICOLOGY",
+    "line": "Toxic alcohols: fomepizole blocks alcohol dehydrogenase.",
+    "sub": "It stops the toxic metabolites from forming.",
+    "points": [
+      [
+        "Fomepizole",
+        "Blocks alcohol dehydrogenase"
+      ],
+      [
+        "Methanol",
+        "Becomes formic acid"
+      ],
+      [
+        "Ethylene glycol",
+        "Becomes glycolic and oxalic acid"
+      ],
+      [
+        "Dialysis",
+        "Significant acidosis, high anion gap, or end organ injury"
+      ]
+    ],
+    "caption": "Methanol and ethylene glycol are not toxic on their own. Alcohol dehydrogenase turns methanol into formic acid, and ethylene glycol into glycolic and oxalic acid. Fomepizole blocks that enzyme. Use hemodialysis for significant acidosis, an elevated anion gap, or end organ injury.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "inh",
+    "tag": "TOXICOLOGY",
+    "line": "Isoniazid overdose: seizures, severe acidosis, coma. Give pyridoxine.",
+    "sub": "Dose it gram for gram.",
+    "points": [
+      [
+        "Triad",
+        "Seizures, profound metabolic acidosis, coma"
+      ],
+      [
+        "Antidote",
+        "IV pyridoxine, gram for gram with the isoniazid ingested"
+      ],
+      [
+        "Unknown dose",
+        "5 g IV over 5 to 10 minutes"
+      ]
+    ],
+    "caption": "Isoniazid overdose causes recurrent seizures, profound metabolic acidosis, and coma. The seizures often resist standard anticonvulsants. The antidote is IV pyridoxine, dosed to match the amount of isoniazid ingested. If the amount is unknown, give 5 g IV over 5 to 10 minutes.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "warfarin",
+    "tag": "HEMATOLOGY",
+    "line": "Warfarin with major bleeding: 4 factor PCC plus IV vitamin K.",
+    "sub": "PCC works now. Vitamin K takes 12 to 24 hours.",
+    "caption": "For warfarin related major bleeding, give 4 factor PCC for immediate reversal together with 5 to 10 mg of IV vitamin K. Vitamin K takes about 12 to 24 hours to work, so it keeps the INR from rebounding after the PCC wears off.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "succ",
+    "tag": "ANESTHESIA",
+    "line": "Succinylcholine: avoid it in burns or trauma that are 24 to 72 hours old.",
+    "sub": "Think hyperkalemia.",
+    "points": [
+      [
+        "Avoid",
+        "Burns or trauma 24 to 72 hours old"
+      ],
+      [
+        "Avoid",
+        "Muscle myopathies and neuromuscular disease"
+      ],
+      [
+        "Ask",
+        "Personal or family history of malignant hyperthermia"
+      ]
+    ],
+    "caption": "Avoid succinylcholine in significant burns or traumatic injuries that are 24 to 72 hours post injury, and in patients with muscle myopathies. Upregulated acetylcholine receptors can cause a dangerous potassium rise. It is also a classic trigger for malignant hyperthermia, so ask about personal and family history.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "magtox",
+    "tag": "OB/GYN",
+    "line": "Magnesium toxicity: lose the patellar reflexes first. Treat with calcium.",
+    "sub": "Check reflexes on every patient getting magnesium.",
+    "points": [
+      [
+        "First sign",
+        "Loss of patellar reflexes"
+      ],
+      [
+        "Next",
+        "Respiratory depression, then cardiac arrest"
+      ],
+      [
+        "Risk",
+        "Kidney injury, since magnesium is cleared by the kidneys"
+      ],
+      [
+        "Antidote",
+        "Calcium gluconate 1 to 3 g over 2 to 5 minutes"
+      ]
+    ],
+    "caption": "Magnesium toxicity shows up in a set order. Patellar reflexes disappear first, then respiratory depression, then cardiac arrest at much higher levels. It is seen with preeclampsia treatment, and kidney injury raises the risk. Treat with IV calcium gluconate, 1 to 3 g over 2 to 5 minutes.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "epiglottitis",
+    "tag": "ENT",
+    "line": "Epiglottitis: thumb sign on the neck X ray. Airway first.",
+    "sub": "Do not upset the patient before the airway is safe.",
+    "caption": "Epiglottitis shows an enlarged epiglottis (thumb sign) on neck imaging. Airway assessment and management take priority over everything else, and any intervention that could upset the patient and trigger obstruction waits until an airway is secured.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "stridor_xray",
+    "tag": "ENT",
+    "line": "Child with stridor and a suspect epiglottis? Do not send them to X ray alone.",
+    "sub": "The airway comes before the picture.",
+    "caption": "Examining the pharynx or larynx can precipitate complete respiratory obstruction in children with epiglottitis. A child with stridor should not be transported to the X ray suite. Call anesthesia and ENT early and secure the airway first.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "ludwig",
+    "tag": "ENT",
+    "line": "Ludwig angina: bilateral floor of mouth cellulitis from a dental source.",
+    "sub": "It can obstruct the airway within hours.",
+    "caption": "Ludwig angina is a rapidly spreading, bilateral, indurated cellulitis of the floor of the mouth and the sublingual and submaxillary spaces. It usually develops from a dental infection and can cause airway obstruction within hours. Think of it when a toothache comes with a swollen, hard floor of mouth.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "acg",
+    "tag": "OPHTHALMOLOGY",
+    "line": "Acute angle closure: painful red eye, halos, and a fixed mid dilated pupil.",
+    "sub": "An eye emergency.",
+    "points": [
+      [
+        "Symptoms",
+        "Eye pain or headache, halos around lights, nausea and vomiting"
+      ],
+      [
+        "Exam",
+        "Red eye, hazy cornea, fixed mid dilated pupil"
+      ],
+      [
+        "Treat",
+        "Acetazolamide and topical timolol, call ophthalmology"
+      ]
+    ],
+    "caption": "Acute angle closure glaucoma is an ophthalmologic emergency. Look for eye pain or headache, rainbow halos, nausea and vomiting, a red eye, a hazy cornea, and a fixed mid dilated pupil. Pressure can reach 60 to 80 mmHg. Treatment includes acetazolamide and topical timolol while ophthalmology is called.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "crao",
+    "tag": "OPHTHALMOLOGY",
+    "line": "Sudden painless vision loss in one eye? Think CRAO and treat it like a stroke.",
+    "sub": "Cherry red spot, pale retina.",
+    "points": [
+      [
+        "Presents",
+        "Sudden, painless vision loss in one eye"
+      ],
+      [
+        "Fundus",
+        "Pale retina with a cherry red macular spot"
+      ],
+      [
+        "Think",
+        "Stroke workup, carotid imaging, and giant cell arteritis"
+      ]
+    ],
+    "caption": "Central retinal artery occlusion presents with sudden, painless, monocular vision loss. The retina is pale with a cherry red macular spot, though some cases lack the spot. CRAO counts as an acute ischemic stroke of the retina, so image the carotids and ask about jaw claudication to catch giant cell arteritis.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "gca",
+    "tag": "RHEUMATOLOGY",
+    "line": "Suspect giant cell arteritis? Start steroids before the biopsy.",
+    "sub": "Permanent vision loss is the risk.",
+    "caption": "Start glucocorticoids as soon as giant cell arteritis is suspected. Delay risks permanent vision loss, most often from anterior ischemic optic neuropathy. ESR is typically elevated, and a normal CRP makes it unlikely. Complete the temporal artery biopsy within 2 weeks of starting steroids.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "rmsf",
+    "tag": "INFECTIOUS DISEASE",
+    "line": "Suspect Rocky Mountain spotted fever? Start doxycycline now.",
+    "sub": "All ages, including children and pregnant women.",
+    "caption": "CDC recommends doxycycline as presumptive treatment for suspected Rocky Mountain spotted fever in patients of all ages, including children and pregnant women. It works best if started within the first 5 days of illness, so treat on suspicion and do not wait for lab confirmation.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "mugr",
+    "tag": "ORTHOPEDICS",
+    "line": "MUGR: Monteggia Ulna, Galeazzi Radius.",
+    "sub": "Two forearm fractures that come with a dislocation.",
+    "points": [
+      [
+        "Monteggia",
+        "Ulna fracture plus radial head dislocation"
+      ],
+      [
+        "Galeazzi",
+        "Radius fracture plus distal radioulnar joint dislocation"
+      ],
+      [
+        "Trick",
+        "MUGR: Monteggia Ulna, Galeazzi Radius"
+      ]
+    ],
+    "caption": "Monteggia is a proximal ulnar fracture with a radial head dislocation. Galeazzi is a distal radial shaft fracture with a dislocation of the distal radioulnar joint. Always image the joint above and below a forearm fracture.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "scaphoid",
+    "tag": "ORTHOPEDICS",
+    "line": "Snuffbox tenderness with a normal X ray? Treat it as a scaphoid fracture.",
+    "sub": "Only about 70 percent show up on the first film.",
+    "points": [
+      [
+        "Exam",
+        "Tenderness in the anatomic snuffbox"
+      ],
+      [
+        "X ray",
+        "Only about 70% seen on the initial films"
+      ],
+      [
+        "Plan",
+        "Thumb spica splint or MRI, repeat imaging at 1 week"
+      ]
+    ],
+    "caption": "Only around 70% of scaphoid fractures are seen on initial radiographs. With snuffbox tenderness and a negative film, immobilize in a thumb spica splint or get an MRI, and repeat imaging at about 1 week if pain persists. A missed fracture can disrupt blood supply to the proximal scaphoid.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "hipdisloc",
+    "tag": "ORTHOPEDICS",
+    "line": "Posterior hip dislocation: leg shortened, adducted, and internally rotated.",
+    "sub": "Reduce within 6 hours if you can.",
+    "caption": "In a posterior hip dislocation the leg is shortened, adducted, and internally rotated. Reduce as soon as possible, preferably within 6 hours, because delay raises the risk of osteonecrosis. Sciatic nerve injury is a known complication, so document the neurovascular exam before and after reduction.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "alvarado",
+    "tag": "SURGERY",
+    "line": "Alvarado score: MANTRELS for appendicitis.",
+    "sub": "Total of 10 points.",
+    "points": [
+      [
+        "1 point each",
+        "Migration, Anorexia, Nausea or vomiting, Rebound, Elevated temp, left Shift"
+      ],
+      [
+        "2 points each",
+        "RLQ Tenderness and Leukocytosis"
+      ],
+      [
+        "Total",
+        "10 points"
+      ]
+    ],
+    "caption": "MANTRELS: Migration of pain to the RLQ, Anorexia, Nausea or vomiting, Tenderness in the RLQ, Rebound, Elevated temperature, Leukocytosis, and left Shift. Tenderness and leukocytosis are worth 2 points each, all others 1 point, for a total of 10.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "aaa",
+    "tag": "VASCULAR",
+    "line": "Ruptured AAA: abdominal pain, hypotension, and a pulsatile mass.",
+    "sub": "The full triad is present in only 25 to 50 percent.",
+    "caption": "The classic triad of ruptured AAA is abdominal or back pain, hypotension, and a pulsatile abdominal mass. The complete triad is seen in only 25 to 50% of patients, so do not wait for all three before thinking of it in an older patient with sudden abdominal or back pain and shock.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "mesenteric",
+    "tag": "SURGERY",
+    "line": "Acute mesenteric ischemia: pain out of proportion to the exam.",
+    "sub": "Think atrial fibrillation.",
+    "points": [
+      [
+        "Clue",
+        "Severe pain with a soft, unimpressive abdomen"
+      ],
+      [
+        "Risk",
+        "Atrial fibrillation (embolus), mostly the SMA"
+      ],
+      [
+        "Test",
+        "CT angiography"
+      ]
+    ],
+    "caption": "Acute mesenteric ischemia causes severe abdominal pain often disproportionate to the exam findings. Embolic cases commonly have atrial fibrillation, and the superior mesenteric artery is the main vessel affected. CT angiography is the preferred imaging test.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "sjs",
+    "tag": "DERMATOLOGY",
+    "line": "Suspected SJS or TEN: stop the culprit drug right away.",
+    "sub": "Think allopurinol, anticonvulsants, and sulfa drugs.",
+    "caption": "In Stevens Johnson syndrome and toxic epidermal necrolysis, the first step is to identify and immediately stop the causative drug. Common culprits include allopurinol, anticonvulsants, and sulfa containing drugs. Onset is usually within a month of starting the drug.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "needledecomp",
+    "tag": "EMERGENCY MEDICINE",
+    "line": "Needle decompression: large bore needle, 4th or 5th intercostal space, midaxillary line.",
+    "sub": "Use a 14 or 16 gauge needle.",
+    "caption": "For tension pneumothorax, a large bore (14 or 16 gauge) needle or finger thoracostomy goes into the 4th or 5th intercostal space along the midaxillary line. Follow with a chest tube.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "hardups",
+    "tag": "NEPHROLOGY",
+    "line": "Normal anion gap acidosis: HARDUPS.",
+    "sub": "Hyperalimentation, Acetazolamide, RTA, Diarrhea, Ureteral diversion, Pancreatic fistula, Saline.",
+    "caption": "Normal anion gap metabolic acidosis: HARDUPS. Hyperalimentation, Acetazolamide, Renal tubular acidosis, Diarrhea, Ureteral diversion, Pancreatic fistula, and Saline infusion. Compare it to MUDPILES for the high gap causes.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "winters",
+    "tag": "NEPHROLOGY",
+    "line": "Winter's formula: expected PCO2 = 1.5 x HCO3 + 8, plus or minus 2.",
+    "sub": "Use it when there is a metabolic acidosis.",
+    "points": [
+      [
+        "Formula",
+        "PCO2 = 1.5 x HCO3 + 8, plus or minus 2"
+      ],
+      [
+        "Higher than predicted",
+        "Added respiratory acidosis"
+      ],
+      [
+        "Lower than predicted",
+        "Added respiratory alkalosis"
+      ]
+    ],
+    "caption": "In metabolic acidosis, predicted PCO2 = 1.5 x HCO3 + 8 (plus or minus 2). If the measured PCO2 is higher, there is also a primary respiratory acidosis. If it is lower, there is also a respiratory alkalosis.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
   }
 ]
