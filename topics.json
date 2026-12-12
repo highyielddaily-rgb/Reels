@@ -1259,9 +1259,10 @@
     "sub": "Do not wait for symptoms.",
     "caption": "Rabies is nearly always fatal once symptoms start. For a bite from a suspect animal, wash the wound with soap and water for 15 minutes, infiltrate rabies immune globulin around the wound, and give the vaccine series. Previously vaccinated patients get vaccine only.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 4,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18119845274593205",
+    "posted_at": "2026-12-12",
+    "posted_slot": "1000"
   },
   {
     "id": "brugada",
