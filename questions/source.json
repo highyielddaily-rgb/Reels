@@ -1,7 +1,7 @@
 [
  {
   "id": "q_acei_cough",
-  "tag": "STEP 1 \u00b7 PHARMACOLOGY",
+  "tag": "STEP 1 · PHARMACOLOGY",
   "palette": 0,
   "stem": "A 62 year old man with heart failure with reduced ejection fraction is started on a medication that blocks the conversion of angiotensin I to angiotensin II. Three weeks later he develops a persistent dry cough. Which of the following best explains this adverse effect?",
   "options": {
@@ -24,7 +24,7 @@
  },
  {
   "id": "q_vomit_alkalosis",
-  "tag": "STEP 1 \u00b7 RENAL",
+  "tag": "STEP 1 · RENAL",
   "palette": 2,
   "stem": "A 24 year old woman presents with 3 days of persistent vomiting. She is lightheaded and has dry mucous membranes. Arterial blood gas shows pH 7.52, PaCO2 48 mm Hg, and HCO3 38 mEq/L. Urine chloride is low. Which of the following is the most appropriate treatment?",
   "options": {
@@ -47,7 +47,7 @@
  },
  {
   "id": "q_rv_infarct",
-  "tag": "STEP 2 CK \u00b7 CARDIOLOGY",
+  "tag": "STEP 2 CK · CARDIOLOGY",
   "palette": 1,
   "stem": "A 55 year old man presents with 40 minutes of crushing chest pain. Blood pressure is 86/54 mm Hg and heart rate is 62/min. He has jugular venous distension and clear lungs. ECG shows ST elevation in leads II, III, and aVF. Which of the following should be avoided in this patient?",
   "options": {
@@ -70,7 +70,7 @@
  },
  {
   "id": "q_epiglottitis",
-  "tag": "EM IN SERVICE \u00b7 PEDIATRICS",
+  "tag": "EM IN SERVICE · PEDIATRICS",
   "palette": 3,
   "stem": "A 3 year old unvaccinated boy is brought in with 6 hours of high fever, drooling, and a muffled voice. He sits leaning forward with his chin out and has inspiratory stridor. Which of the following is the most appropriate next step?",
   "options": {
@@ -93,7 +93,7 @@
  },
  {
   "id": "q_tension_ptx",
-  "tag": "STEP 2 CK \u00b7 TRAUMA",
+  "tag": "STEP 2 CK · TRAUMA",
   "palette": 4,
   "stem": "A 28 year old man is brought in after a motor vehicle collision. Blood pressure is 80/50 mm Hg, heart rate is 132/min, and oxygen saturation is 86%. He has distended neck veins, absent breath sounds on the right, and tracheal deviation to the left. Which of the following is the most appropriate next step?",
   "options": {
@@ -116,7 +116,7 @@
  },
  {
   "id": "q_meningococcus",
-  "tag": "STEP 1 \u00b7 MICROBIOLOGY",
+  "tag": "STEP 1 · MICROBIOLOGY",
   "palette": 5,
   "stem": "A 19 year old college student presents with fever, severe headache, neck stiffness, and a petechial rash on the trunk. Lumbar puncture shows gram negative diplococci. His roommate asks about preventive treatment. Which of the following is the most appropriate prophylaxis for close contacts?",
   "options": {
@@ -139,7 +139,7 @@
  },
  {
   "id": "q_warfarin_inr",
-  "tag": "IM IN SERVICE \u00b7 HEMATOLOGY",
+  "tag": "IM IN SERVICE · HEMATOLOGY",
   "palette": 0,
   "stem": "A 71 year old man with atrial fibrillation takes warfarin. On a routine lab check his INR is 12.4. He has no bleeding and no symptoms. Which of the following is the most appropriate management?",
   "options": {
@@ -162,7 +162,7 @@
  },
  {
   "id": "q_ruptured_ectopic",
-  "tag": "STEP 2 CK \u00b7 OB GYN",
+  "tag": "STEP 2 CK · OB GYN",
   "palette": 2,
   "stem": "A 26 year old woman presents with 6 hours of severe lower abdominal pain and light vaginal spotting. Her last menstrual period was 7 weeks ago. Blood pressure is 82/50 mm Hg and heart rate is 128/min. The abdomen is tender and urine hCG is positive. Bedside ultrasound shows free fluid in the hepatorenal space. Which of the following is the most appropriate next step?",
   "options": {
@@ -185,7 +185,7 @@
  },
  {
   "id": "q_odms",
-  "tag": "STEP 1 \u00b7 NEUROLOGY",
+  "tag": "STEP 1 · NEUROLOGY",
   "palette": 3,
   "stem": "A 52 year old woman with chronic alcohol use is admitted with confusion and a serum sodium of 108 mEq/L. Treatment raises her sodium to 128 mEq/L over 12 hours. Four days later she develops dysarthria, dysphagia, and flaccid quadriparesis, with preserved vertical eye movements and blinking. Which of the following is the most likely diagnosis?",
   "options": {
@@ -208,7 +208,7 @@
  },
  {
   "id": "q_organophosphate",
-  "tag": "EM IN SERVICE \u00b7 TOXICOLOGY",
+  "tag": "EM IN SERVICE · TOXICOLOGY",
   "palette": 4,
   "stem": "A 41 year old farmworker is brought in after spraying pesticides without protective equipment. He has diaphoresis, salivation, lacrimation, diarrhea, bronchorrhea, bradycardia, and muscle fasciculations. Which of the following is the most appropriate pharmacologic treatment?",
   "options": {
@@ -231,7 +231,7 @@
  },
  {
   "id": "q_dka_potassium",
-  "tag": "STEP 2 \u00b7 EMERGENCY MEDICINE",
+  "tag": "STEP 2 · EMERGENCY MEDICINE",
   "palette": 0,
   "stem": "A 24 year old woman with type 1 diabetes presents with vomiting and deep rapid breathing. Glucose is 520 mg/dL, pH 7.05, bicarbonate 6 mEq/L, and serum potassium 2.9 mEq/L. IV fluids are running. What is the most appropriate next step?",
   "options": {
@@ -254,7 +254,7 @@
  },
  {
   "id": "q_wernicke",
-  "tag": "STEP 2 \u00b7 EMERGENCY MEDICINE",
+  "tag": "STEP 2 · EMERGENCY MEDICINE",
   "palette": 1,
   "stem": "A 52 year old man with chronic alcohol use is brought in confused, with horizontal nystagmus and a wide based gait. Fingerstick glucose is 60 mg/dL. What is the most appropriate treatment?",
   "options": {
@@ -277,7 +277,7 @@
  },
  {
   "id": "q_hyperk_calcium",
-  "tag": "STEP 2 \u00b7 EMERGENCY MEDICINE",
+  "tag": "STEP 2 · EMERGENCY MEDICINE",
   "palette": 2,
   "stem": "A 58 year old man on dialysis missed his last session. Potassium is 7.4 mEq/L and the ECG shows peaked T waves with a widened QRS. Which medication should be given first?",
   "options": {
@@ -300,7 +300,7 @@
  },
  {
   "id": "q_dissection_esmolol",
-  "tag": "STEP 2 \u00b7 CARDIOLOGY",
+  "tag": "STEP 2 · CARDIOLOGY",
   "palette": 3,
   "stem": "A 62 year old man with hypertension has sudden tearing chest pain radiating to the back. BP is 190/110 mmHg and heart rate is 105. CT angiography shows a type A aortic dissection. Which medication should be started first?",
   "options": {
@@ -323,7 +323,7 @@
  },
  {
   "id": "q_tca_bicarb",
-  "tag": "STEP 1 \u00b7 PHARMACOLOGY",
+  "tag": "STEP 1 · PHARMACOLOGY",
   "palette": 4,
   "stem": "A 30 year old woman is brought in after an amitriptyline overdose. She is hypotensive, has a QRS of 140 ms, and then has a seizure. Which treatment is most appropriate for the cardiac toxicity?",
   "options": {
@@ -346,7 +346,7 @@
  },
  {
   "id": "q_ttp_plasma",
-  "tag": "STEP 2 \u00b7 HEMATOLOGY",
+  "tag": "STEP 2 · HEMATOLOGY",
   "palette": 5,
   "stem": "A 34 year old woman has fever, confusion, petechiae, hemoglobin 7 g/dL, platelets 12,000/uL, and schistocytes on the smear. Creatinine is elevated and PT and INR are normal. What is the most appropriate next step?",
   "options": {
@@ -369,7 +369,7 @@
  },
  {
   "id": "q_cauda_mri",
-  "tag": "STEP 2 \u00b7 EMERGENCY MEDICINE",
+  "tag": "STEP 2 · EMERGENCY MEDICINE",
   "palette": 0,
   "stem": "A 45 year old man has low back pain, bilateral leg weakness, numbness around the genitals and buttocks, and urinary retention. What is the most appropriate next step?",
   "options": {
@@ -392,7 +392,7 @@
  },
  {
   "id": "q_hit_argatroban",
-  "tag": "STEP 2 \u00b7 HEMATOLOGY",
+  "tag": "STEP 2 · HEMATOLOGY",
   "palette": 1,
   "stem": "A 65 year old man is on IV heparin after cardiac surgery. On day 7 his platelet count falls from 250,000 to 90,000/uL and he develops a new deep vein thrombosis. What is the best next step?",
   "options": {
@@ -415,7 +415,7 @@
  },
  {
   "id": "q_apap_nac",
-  "tag": "STEP 1 \u00b7 PHARMACOLOGY",
+  "tag": "STEP 1 · PHARMACOLOGY",
   "palette": 2,
   "stem": "A 19 year old presents after an intentional acetaminophen ingestion. A level drawn 6 hours after ingestion is above the treatment line on the Rumack Matthew nomogram. What is the most appropriate treatment?",
   "options": {
@@ -438,7 +438,7 @@
  },
  {
   "id": "q_digoxin_fab",
-  "tag": "STEP 1 \u00b7 PHARMACOLOGY",
+  "tag": "STEP 1 · PHARMACOLOGY",
   "palette": 3,
   "stem": "A 72 year old man with chronic kidney disease takes digoxin and presents with nausea, visual changes, a potassium of 6.5 mEq/L, and a ventricular arrhythmia. Which treatment is most appropriate?",
   "options": {
@@ -458,5 +458,235 @@
   },
   "takeaway": "Life threatening digoxin toxicity: give digoxin immune Fab.",
   "kind": "Step 1, pharmacology"
+ },
+ {
+  "id": "q_ethylene_glycol",
+  "tag": "STEP 2 · TOXICOLOGY",
+  "palette": 4,
+  "stem": "A 34 year old man is brought in confused after drinking antifreeze. He has a high anion gap metabolic acidosis, an osmolar gap of 25, and calcium oxalate crystals in the urine. Which treatment should be started now?",
+  "options": {
+   "A": "Naloxone",
+   "B": "Hydroxocobalamin",
+   "C": "Fomepizole",
+   "D": "N acetylcysteine",
+   "E": "Activated charcoal"
+  },
+  "correct": "C",
+  "why": {
+   "A": "No opioid toxidrome is described.",
+   "B": "Hydroxocobalamin treats cyanide toxicity.",
+   "C": "Fomepizole blocks alcohol dehydrogenase so ethylene glycol is not turned into its toxic acid metabolites. Start it as soon as poisoning is suspected.",
+   "D": "NAC is the antidote for acetaminophen.",
+   "E": "Alcohols are absorbed quickly and charcoal does not bind them well."
+  },
+  "takeaway": "Anion gap acidosis + osmolar gap + oxalate crystals: think ethylene glycol and give fomepizole.",
+  "kind": "Step 2, toxicology"
+ },
+ {
+  "id": "q_lithium_dialysis",
+  "tag": "STEP 2 · TOXICOLOGY",
+  "palette": 5,
+  "stem": "A 68 year old woman on lithium for bipolar disorder recently started ibuprofen and lisinopril. She now has coarse tremor, ataxia, polyuria, and a seizure. Lithium level is 3.2 mEq/L. Which is the most appropriate treatment?",
+  "options": {
+   "A": "Hemodialysis",
+   "B": "Activated charcoal",
+   "C": "Oral furosemide",
+   "D": "Fomepizole",
+   "E": "Sodium bicarbonate"
+  },
+  "correct": "A",
+  "why": {
+   "A": "Seizure or decreased consciousness is an indication for hemodialysis regardless of the level. Lithium is small, water soluble, and dialyzable.",
+   "B": "Activated charcoal does not bind lithium.",
+   "C": "A loop diuretic does not remove lithium and risks worsening volume depletion.",
+   "D": "Fomepizole is for toxic alcohols.",
+   "E": "Bicarbonate is not an antidote for lithium."
+  },
+  "takeaway": "Lithium toxicity with seizures or altered mental status: hemodialysis. Charcoal does not bind lithium.",
+  "kind": "Step 2, toxicology"
+ },
+ {
+  "id": "q_bb_glucagon",
+  "tag": "STEP 1 · PHARMACOLOGY",
+  "palette": 0,
+  "stem": "A 45 year old woman has a metoprolol overdose with HR 38 and BP 70/40. She remains hypotensive after IV fluids and atropine. Which agent is the next best addition?",
+  "options": {
+   "A": "Flumazenil",
+   "B": "Digoxin immune Fab",
+   "C": "Physostigmine",
+   "D": "Glucagon",
+   "E": "Pralidoxime"
+  },
+  "correct": "D",
+  "why": {
+   "A": "Flumazenil reverses benzodiazepines.",
+   "B": "Digoxin Fab is for digoxin toxicity.",
+   "C": "Physostigmine treats anticholinergic toxicity.",
+   "D": "Glucagon raises cAMP and heart rate and contractility while bypassing the blocked beta receptor. It is an early agent after atropine and fluids. Other options include high dose insulin and calcium.",
+   "E": "Pralidoxime is for organophosphates."
+  },
+  "takeaway": "Beta blocker overdose not responding to atropine and fluids: glucagon, then consider high dose insulin and calcium.",
+  "kind": "Step 1, pharmacology"
+ },
+ {
+  "id": "q_torsades_mg",
+  "tag": "STEP 2 · CARDIOLOGY",
+  "palette": 1,
+  "stem": "A 62 year old woman on haloperidol and ondansetron has a QTc of 580 ms and runs of polymorphic ventricular tachycardia with a changing axis. She has a pulse and is stable. Which is the best initial treatment?",
+  "options": {
+   "A": "IV amiodarone",
+   "B": "IV magnesium sulfate",
+   "C": "IV procainamide",
+   "D": "IV adenosine",
+   "E": "IV verapamil"
+  },
+  "correct": "B",
+  "why": {
+   "A": "Amiodarone prolongs the QT interval and is avoided in torsades.",
+   "B": "IV magnesium sulfate (about 2 g over 1 to 2 minutes) is first line for torsades. Also stop the offending drugs. Unstable patients need unsynchronized shock.",
+   "C": "Class Ia agents like procainamide prolong the QT interval.",
+   "D": "Adenosine does not treat torsades.",
+   "E": "Verapamil is not a treatment for torsades."
+  },
+  "takeaway": "Torsades: IV magnesium, stop QT prolonging drugs, shock if unstable.",
+  "kind": "Step 2, cardiology"
+ },
+ {
+  "id": "q_testicular_torsion",
+  "tag": "STEP 2 · UROLOGY",
+  "palette": 2,
+  "stem": "A 14 year old boy has 2 hours of sudden severe left scrotal pain with nausea and vomiting. The left testis is high riding and the cremasteric reflex is absent. What is the best next step?",
+  "options": {
+   "A": "Scrotal ultrasound and wait for the result",
+   "B": "Ceftriaxone and doxycycline",
+   "C": "NSAIDs and scrotal elevation",
+   "D": "Urinalysis, then observe",
+   "E": "Immediate surgical exploration"
+  },
+  "correct": "E",
+  "why": {
+   "A": "Doppler is useful, but referral should not be delayed to get it when suspicion is high.",
+   "B": "Antibiotics treat epididymitis, which is not the picture here.",
+   "C": "This delays definitive care while the testis is ischemic.",
+   "D": "Urinalysis is often normal in torsion and observing risks testicular loss.",
+   "E": "Salvage is highest within about 6 hours. Go straight to surgical exploration, with manual detorsion only as a bridge if surgery is delayed."
+  },
+  "takeaway": "High riding testis, absent cremasteric reflex, sudden pain: surgery now. Do not let imaging delay it.",
+  "kind": "Step 2, urology"
+ },
+ {
+  "id": "q_serotonin_syndrome",
+  "tag": "STEP 2 · TOXICOLOGY",
+  "palette": 3,
+  "stem": "A 29 year old man on sertraline took extra tramadol. He is agitated and diaphoretic with inducible clonus, hyperreflexia, and a temperature of 38.6 C. Which is the best initial management?",
+  "options": {
+   "A": "Dantrolene",
+   "B": "Bromocriptine",
+   "C": "Stop serotonergic drugs and give a benzodiazepine",
+   "D": "Oral acetaminophen alone",
+   "E": "Haloperidol"
+  },
+  "correct": "C",
+  "why": {
+   "A": "Dantrolene is not standard treatment for serotonin syndrome.",
+   "B": "Bromocriptine is not a recognized treatment for serotonin syndrome.",
+   "C": "Diagnosis is clinical (Hunter criteria: serotonergic drug plus clonus, or tremor with hyperreflexia). Stop all serotonergic drugs, sedate with benzodiazepines, and cool. Cyproheptadine if symptoms persist.",
+   "D": "Hyperthermia is treated by cooling, so acetaminophen alone is inadequate.",
+   "E": "Antipsychotics are not part of treatment. Benzodiazepines are used for agitation."
+  },
+  "takeaway": "Serotonin syndrome: clonus and hyperreflexia. Stop the drugs, benzodiazepines, cool, cyproheptadine if persistent.",
+  "kind": "Step 2, toxicology"
+ },
+ {
+  "id": "q_wpw_afib",
+  "tag": "STEP 2 · CARDIOLOGY",
+  "palette": 4,
+  "stem": "A 31 year old man with known Wolff Parkinson White syndrome has palpitations. BP is 78/50. ECG shows an irregular, very fast, wide complex tachycardia. Which is the best treatment?",
+  "options": {
+   "A": "IV diltiazem",
+   "B": "IV adenosine",
+   "C": "IV digoxin",
+   "D": "Synchronized cardioversion",
+   "E": "IV metoprolol"
+  },
+  "correct": "D",
+  "why": {
+   "A": "Nondihydropyridine calcium channel blockers are contraindicated and can trigger ventricular fibrillation.",
+   "B": "Adenosine is contraindicated in AF with WPW.",
+   "C": "Digoxin is contraindicated because it can speed conduction over the accessory pathway.",
+   "D": "Cardioversion is the treatment of choice for AF with WPW, and this patient is hypotensive. If cardioversion is not possible, IV procainamide or ibutilide is preferred.",
+   "E": "AV node blocking drugs may be fatal here."
+  },
+  "takeaway": "Irregular wide complex tachycardia in WPW: no AV nodal blockers. Cardioversion, or procainamide if that is not possible.",
+  "kind": "Step 2, cardiology"
+ },
+ {
+  "id": "q_anaphylaxis_epi",
+  "tag": "STEP 2 · EMERGENCY MEDICINE",
+  "palette": 5,
+  "stem": "A 25 year old woman develops hives, wheezing, and a BP of 82/50 minutes after a bee sting. Which is the best first treatment?",
+  "options": {
+   "A": "IV diphenhydramine",
+   "B": "IM epinephrine into the anterolateral thigh",
+   "C": "IV methylprednisolone",
+   "D": "Nebulized albuterol",
+   "E": "IV famotidine"
+  },
+  "correct": "B",
+  "why": {
+   "A": "Antihistamines are adjuncts only and do not treat shock or airway edema.",
+   "B": "IM epinephrine in the anterolateral thigh is first line and should not be delayed.",
+   "C": "Steroids are adjuncts and act slowly.",
+   "D": "Albuterol may help bronchospasm but does not treat hypotension or airway edema.",
+   "E": "H2 blockers are adjunct therapy given after epinephrine."
+  },
+  "takeaway": "Anaphylaxis: epinephrine first, IM, anterolateral thigh. Everything else is an adjunct.",
+  "kind": "Step 2, emergency medicine"
+ },
+ {
+  "id": "q_status_im_midazolam",
+  "tag": "STEP 2 · NEUROLOGY",
+  "palette": 0,
+  "stem": "A 40 year old man has been seizing for 6 minutes. He has no IV access. Which is the best initial treatment?",
+  "options": {
+   "A": "IV levetiracetam",
+   "B": "IV fosphenytoin",
+   "C": "IV valproate",
+   "D": "Propofol infusion",
+   "E": "IM midazolam"
+  },
+  "correct": "E",
+  "why": {
+   "A": "Second line agent, used after a benzodiazepine fails.",
+   "B": "Second line agent, used after a benzodiazepine fails.",
+   "C": "Second line agent, used after a benzodiazepine fails.",
+   "D": "Reserved for refractory status epilepticus after other therapies.",
+   "E": "Benzodiazepines are first line. IM midazolam is effective and was superior to IV lorazepam in adults without IV access."
+  },
+  "takeaway": "Seizing 5 minutes or more: benzodiazepine first. No IV: IM midazolam.",
+  "kind": "Step 2, neurology"
+ },
+ {
+  "id": "q_stroke_bp_tpa",
+  "tag": "STEP 2 · NEUROLOGY",
+  "palette": 1,
+  "stem": "A 70 year old man has left hemiparesis that started 2 hours ago. Noncontrast CT shows no hemorrhage. BP is 205/112. He is otherwise eligible for thrombolysis. What is the best next step?",
+  "options": {
+   "A": "Lower BP to below 185/110, then give thrombolysis",
+   "B": "Give alteplase now",
+   "C": "Allow permissive hypertension and withhold thrombolysis",
+   "D": "Give aspirin and admit",
+   "E": "Get an MRI before any treatment"
+  },
+  "correct": "A",
+  "why": {
+   "A": "BP must be below 185/110 before thrombolysis. Treat the BP first, then give the lytic if he is still eligible.",
+   "B": "Giving a lytic with BP above 185/110 raises bleeding risk.",
+   "C": "Permissive hypertension (treat only above 220/120) applies to patients not receiving thrombolysis.",
+   "D": "Aspirin does not replace thrombolysis in an eligible patient.",
+   "E": "CT has already excluded hemorrhage, and delaying treatment worsens outcome."
+  },
+  "takeaway": "Before thrombolysis, BP must be under 185/110. Without lytics, treat only above 220/120.",
+  "kind": "Step 2, neurology"
  }
 ]
