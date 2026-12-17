@@ -1860,5 +1860,553 @@
     "posted": false,
     "media_id": null,
     "posted_at": null
+  },
+  {
+    "id": "ottawaknee",
+    "tag": "ORTHOPEDICS",
+    "line": "Ottawa knee rule: any one of five findings means imaging.",
+    "sub": "Acute knee injury.",
+    "points": [
+      [
+        "Age",
+        "55 or older"
+      ],
+      [
+        "Tender",
+        "Isolated patella or fibular head"
+      ],
+      [
+        "Motion",
+        "Cannot flex to 90 degrees"
+      ],
+      [
+        "Gait",
+        "Cannot take 4 steps, then and now"
+      ]
+    ],
+    "caption": "Image the knee for any of these: age 55 or older, isolated patella tenderness, fibular head tenderness, inability to flex to 90 degrees, or inability to take 4 steps both right after the injury and in the ED.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "kanavel",
+    "tag": "HAND",
+    "line": "Kanavel signs: four clues to flexor tenosynovitis.",
+    "sub": "This finger needs a hand surgeon.",
+    "points": [
+      [
+        "1",
+        "Fusiform swelling"
+      ],
+      [
+        "2",
+        "Finger held in flexion"
+      ],
+      [
+        "3",
+        "Tender along the flexor sheath"
+      ],
+      [
+        "4",
+        "Pain with passive extension"
+      ]
+    ],
+    "caption": "Pyogenic flexor tenosynovitis is a surgical problem in a tight space. Look for a sausage shaped finger, a flexed resting posture, tenderness along the flexor sheath, and pain with passive extension.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "hints",
+    "tag": "NEUROLOGY",
+    "line": "HINTS exam: in constant vertigo, a normal head impulse is the scary result.",
+    "sub": "Use it for continuous vertigo with nystagmus.",
+    "points": [
+      [
+        "Head impulse",
+        "Normal suggests central"
+      ],
+      [
+        "Nystagmus",
+        "Changes direction suggests central"
+      ],
+      [
+        "Test of skew",
+        "Vertical correction suggests central"
+      ]
+    ],
+    "caption": "In acute continuous vertigo with nystagmus, three findings point to a central cause such as stroke: a normal head impulse test, direction changing nystagmus, or skew deviation. Any one of them is enough to worry.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "lemierre",
+    "tag": "INFECTIOUS DISEASE",
+    "line": "Sore throat, then neck pain, sepsis, and lung nodules? Think Lemierre.",
+    "sub": "Fusobacterium necrophorum is the classic bug.",
+    "caption": "Lemierre syndrome is septic thrombophlebitis of the internal jugular vein after a throat infection. Clots seed the lungs with septic emboli. Think of it in a young patient who gets much sicker after pharyngitis.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "centor",
+    "tag": "EMERGENCY MEDICINE",
+    "line": "Centor criteria: exudate, tender nodes, fever, and no cough.",
+    "sub": "McIsaac adjusts for age.",
+    "points": [
+      [
+        "Tonsils",
+        "Exudate or swelling"
+      ],
+      [
+        "Nodes",
+        "Tender anterior cervical"
+      ],
+      [
+        "Temp",
+        "Over 38 C"
+      ],
+      [
+        "Cough",
+        "Absent"
+      ]
+    ],
+    "caption": "Each Centor finding scores 1 point for strep pharyngitis. The McIsaac version adds 1 point for ages 3 to 14 and subtracts 1 point for age 45 or older. A low score argues against testing and antibiotics.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "hfburn",
+    "tag": "TOXICOLOGY",
+    "line": "Hydrofluoric acid burn: the antidote is calcium.",
+    "sub": "A small burn can drop the serum calcium.",
+    "caption": "Fluoride binds calcium and magnesium. Watch for pain out of proportion (it can be delayed with dilute solutions), hypocalcemia, hypomagnesemia, and arrhythmias. Treat with calcium gluconate and keep the patient on the monitor.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "triadofdeath",
+    "tag": "TRAUMA",
+    "line": "Trauma triad of death: hypothermia, acidosis, coagulopathy.",
+    "sub": "Each one makes the others worse.",
+    "caption": "In major hemorrhage, cold blood does not clot, poor perfusion builds acid, and ongoing bleeding feeds both. Warm the patient, stop the bleeding, and resuscitate with blood products early.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "curb65",
+    "tag": "PULMONOLOGY",
+    "line": "CURB 65: a quick score for who with pneumonia needs admission.",
+    "sub": "One point each.",
+    "points": [
+      [
+        "C",
+        "Confusion"
+      ],
+      [
+        "U",
+        "BUN over 19 mg/dL"
+      ],
+      [
+        "R",
+        "Respiratory rate 30 or more"
+      ],
+      [
+        "B and 65",
+        "SBP under 90 or DBP 60 or less, age 65+"
+      ]
+    ],
+    "caption": "CURB 65 estimates pneumonia severity. A score of 0 to 1 supports outpatient care. A score of 2 or more supports admission. Clinical judgment and oxygenation still matter.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "mobitz",
+    "tag": "CARDIOLOGY",
+    "line": "Mobitz I drifts before it drops. Mobitz II drops without warning.",
+    "sub": "Second degree AV block.",
+    "points": [
+      [
+        "Mobitz I",
+        "PR lengthens, then a dropped QRS"
+      ],
+      [
+        "Mobitz II",
+        "PR constant, then a dropped QRS"
+      ],
+      [
+        "Why care",
+        "Type II can become complete block"
+      ]
+    ],
+    "caption": "Mobitz I: the PR gets longer until a beat drops. With a narrow QRS it is usually at the AV node and often benign. Mobitz II: the PR stays fixed, then a beat drops. It can jump to complete heart block and usually needs a pacemaker.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "samter",
+    "tag": "ALLERGY",
+    "line": "Samter triad: asthma, nasal polyps, and aspirin sensitivity.",
+    "sub": "Also called aspirin exacerbated respiratory disease.",
+    "caption": "Patients with this triad can have severe bronchospasm after aspirin or other NSAIDs. Ask about nasal polyps before reaching for ketorolac in an asthmatic.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "fightbite",
+    "tag": "EMERGENCY MEDICINE",
+    "line": "A cut over the knuckle after a punch is a human bite until proven otherwise.",
+    "sub": "Think Eikenella.",
+    "caption": "Clenched fist bites can reach the joint and tendon. Explore and irrigate, X ray for fracture or tooth fragment, give amoxicillin clavulanate, leave the wound open, and involve hand surgery.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "nursemaid",
+    "tag": "PEDIATRICS",
+    "line": "Nursemaid elbow: try hyperpronation first.",
+    "sub": "It works more often on the first attempt.",
+    "caption": "A toddler pulled by the hand who now will not use the arm likely has a radial head subluxation. Hyperpronation succeeds more often on the first try than supination with flexion. Image first if the story or exam suggests fracture.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "kocher",
+    "tag": "PEDIATRICS",
+    "line": "Kocher criteria: septic hip versus transient synovitis.",
+    "sub": "The more criteria, the higher the risk.",
+    "points": [
+      [
+        "Fever",
+        "Over 38.5 C"
+      ],
+      [
+        "Weight",
+        "Cannot bear weight"
+      ],
+      [
+        "ESR",
+        "Over 40 mm/hr"
+      ],
+      [
+        "WBC",
+        "Over 12,000"
+      ]
+    ],
+    "caption": "In a child with a painful hip, count fever, refusal to bear weight, ESR, and WBC. In the original study the chance of septic arthritis was about 3 percent with 1 criterion, 40 percent with 2, 93 percent with 3, and 99 percent with 4.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "priapism",
+    "tag": "UROLOGY",
+    "line": "Painful erection over 4 hours is ischemic priapism. Treat it now.",
+    "sub": "Time is tissue.",
+    "caption": "Ischemic priapism is rigid and painful. First line care is aspiration of the corpora and intracavernosal phenylephrine, with blood pressure and heart rate monitoring. Call urology early.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "hamman",
+    "tag": "EMERGENCY MEDICINE",
+    "line": "Hamman sign: a crunch with each heartbeat means air in the mediastinum.",
+    "sub": "Listen with the patient on the left side.",
+    "caption": "Hamman sign is a crunching or clicking sound timed with the heartbeat, heard in pneumomediastinum. It is often best heard in the left lateral position. In a vomiting patient, think about esophageal rupture.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "wellsdvt",
+    "tag": "VASCULAR",
+    "line": "Wells DVT score: 2 or more means DVT is likely.",
+    "sub": "Likely goes to ultrasound. Unlikely can start with a D dimer.",
+    "caption": "Points come from active cancer, recent immobilization or surgery, deep vein tenderness, whole leg swelling, calf swelling of 3 cm or more, pitting edema, collateral veins, and prior DVT. Subtract 2 if another diagnosis is at least as likely.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "aeioutips",
+    "tag": "EMERGENCY MEDICINE",
+    "line": "Altered mental status: run through AEIOU TIPS.",
+    "sub": "And check the glucose first.",
+    "points": [
+      [
+        "A E",
+        "Alcohol, acidosis, epilepsy, electrolytes, endocrine"
+      ],
+      [
+        "I O U",
+        "Infection, overdose, oxygen, uremia"
+      ],
+      [
+        "T I",
+        "Trauma, tumor, insulin"
+      ],
+      [
+        "P S",
+        "Poisons, psychiatric, stroke, shock"
+      ]
+    ],
+    "caption": "AEIOU TIPS is a memory aid for the causes of altered mental status. Start with airway, vitals, and a fingerstick glucose, then work down the list.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "ironod",
+    "tag": "TOXICOLOGY",
+    "line": "Serious iron overdose: the antidote is deferoxamine.",
+    "sub": "GI symptoms can improve before the patient crashes.",
+    "caption": "Give deferoxamine for systemic toxicity, metabolic acidosis, worsening symptoms, or a serum iron level that predicts moderate or severe toxicity. A quiet period after early vomiting does not mean the danger has passed.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "epsilon",
+    "tag": "ECG PEARL",
+    "line": "Epsilon wave: a small blip at the end of the QRS in V1 to V3.",
+    "sub": "Think arrhythmogenic right ventricular cardiomyopathy.",
+    "caption": "An epsilon wave is a small deflection just after the QRS in the right precordial leads. It is a classic clue to arrhythmogenic right ventricular cardiomyopathy, a cause of syncope and sudden death in young people.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "chesttubesafe",
+    "tag": "PROCEDURE TIP",
+    "line": "Chest tube: stay inside the triangle of safety.",
+    "sub": "Go over the top of the rib.",
+    "points": [
+      [
+        "Front",
+        "Lateral edge of pectoralis major"
+      ],
+      [
+        "Back",
+        "Anterior edge of latissimus dorsi"
+      ],
+      [
+        "Floor",
+        "Nipple line, about 5th intercostal space"
+      ],
+      [
+        "Apex",
+        "Below the axilla"
+      ]
+    ],
+    "caption": "The triangle of safety protects muscle, breast tissue, and vessels. Enter over the superior edge of the rib to avoid the neurovascular bundle that runs under each rib.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "hus",
+    "tag": "HEMATOLOGY",
+    "line": "HUS triad: hemolytic anemia, low platelets, and acute kidney injury.",
+    "sub": "Classic after Shiga toxin E. coli in a child.",
+    "caption": "Think hemolytic uremic syndrome in a child who turns pale with low urine output after bloody diarrhea. Check a CBC, smear for schistocytes, and creatinine.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "sfsyncope",
+    "tag": "EMERGENCY MEDICINE",
+    "line": "San Francisco syncope rule: CHESS.",
+    "sub": "Any one means not low risk.",
+    "points": [
+      [
+        "C H",
+        "CHF history, hematocrit under 30"
+      ],
+      [
+        "E",
+        "ECG new change or not sinus"
+      ],
+      [
+        "S S",
+        "Shortness of breath, SBP under 90"
+      ]
+    ],
+    "caption": "The San Francisco syncope rule flags patients at risk of serious short term outcomes. A negative rule does not replace your judgment or a careful ECG read.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "catbite",
+    "tag": "INFECTIOUS DISEASE",
+    "line": "Cat bite infection: think Pasteurella. Drug of choice: amoxicillin clavulanate.",
+    "sub": "Small punctures, deep trouble.",
+    "caption": "Cat teeth make narrow, deep punctures that can seed tendon sheaths and joints. Irrigate well, give amoxicillin clavulanate, and check tetanus and rabies risk.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "lplevel",
+    "tag": "PROCEDURE TIP",
+    "line": "Lumbar puncture in adults: L3 to L4 or L4 to L5.",
+    "sub": "The line across the iliac crests marks about L4.",
+    "caption": "Find the top of both iliac crests and draw a line between them. That line crosses about L4, so the nearby interspaces are your target. Position well before you pick up the needle.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "backredflags",
+    "tag": "EMERGENCY MEDICINE",
+    "line": "Back pain red flags you must not miss.",
+    "sub": "Think epidural abscess, cauda equina, cancer, fracture.",
+    "points": [
+      [
+        "Infection",
+        "Fever, IV drug use, immunosuppression"
+      ],
+      [
+        "Cord",
+        "Saddle anesthesia, bladder change, weakness"
+      ],
+      [
+        "Cancer",
+        "History of cancer, weight loss"
+      ],
+      [
+        "Fracture",
+        "Trauma, older age, steroids"
+      ]
+    ],
+    "caption": "Most back pain is benign. These features change the workup and often mean urgent imaging. Do a full neuro exam and check a post void residual when cauda equina is on the list.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "vibrio",
+    "tag": "INFECTIOUS DISEASE",
+    "line": "Liver disease plus seawater or raw oysters plus bullae? Think Vibrio vulnificus.",
+    "sub": "Start antibiotics and call surgery early.",
+    "caption": "Vibrio vulnificus can cause hemorrhagic bullae, necrotizing infection, and sepsis, especially with liver disease. CDC advises a third generation cephalosporin such as ceftazidime plus doxycycline.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "basilarskull",
+    "tag": "TRAUMA",
+    "line": "Raccoon eyes and Battle sign mean basilar skull fracture.",
+    "sub": "They can take 1 to 3 days to appear.",
+    "caption": "Also look for hemotympanum and clear fluid from the nose or ear. A normal look early on does not rule out a basilar skull fracture, so image based on the mechanism and exam.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "canadianct",
+    "tag": "TRAUMA",
+    "line": "Canadian CT Head: the five high risk features.",
+    "sub": "For minor head injury. Not for patients on warfarin or with a bleeding disorder.",
+    "points": [
+      [
+        "Mental status",
+        "GCS under 15 at 2 hours"
+      ],
+      [
+        "Skull",
+        "Open, depressed, or basilar signs"
+      ],
+      [
+        "Vomiting",
+        "2 or more episodes"
+      ],
+      [
+        "Age",
+        "65 or older"
+      ]
+    ],
+    "caption": "Any high risk feature means CT for minor head injury. Medium risk features are amnesia for 30 minutes or more before impact and a dangerous mechanism.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "dialysisaeiou",
+    "tag": "NEPHROLOGY",
+    "line": "Emergent dialysis indications: AEIOU.",
+    "sub": "Call nephrology early.",
+    "points": [
+      [
+        "A E",
+        "Acidosis, electrolytes"
+      ],
+      [
+        "I",
+        "Ingestions such as toxic alcohols or lithium"
+      ],
+      [
+        "O U",
+        "Volume overload, uremia"
+      ]
+    ],
+    "caption": "Think dialysis when these do not respond to medical therapy or are dangerous on arrival: acidosis, electrolytes (mainly high potassium), ingestions, overload, and uremia.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "hypok_ecg",
+    "tag": "ECG PEARL",
+    "line": "Low potassium on ECG: flat T waves, ST depression, and U waves.",
+    "sub": "Check the magnesium too.",
+    "caption": "Hypokalemia flattens the T wave, depresses the ST segment, and brings out U waves, so the QT can look long. It raises the risk of arrhythmia. Replace potassium and magnesium and watch the monitor.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
   }
 ]

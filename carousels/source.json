@@ -6048,5 +6048,497 @@
     ]
    }
   ]
+ },
+ {
+  "id": "fc-id-04",
+  "palette": 0,
+  "caption": "Flashcard ID-04 (Infectious Disease): Which organisms are the classic cause of nonpurulent cellulitis? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 INFECTIOUS DISEASE",
+    "title": "Which organisms are the classic cause of nonpurulent cellulitis?",
+    "sub": "Card ID-04 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 ID-04",
+    "title": "Answer",
+    "text": "Beta hemolytic streptococci",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Clue",
+      "Spreading warm red skin with no pus or abscess"
+     ],
+     [
+      "Staph",
+      "Think of it more with pus, abscess, or penetrating trauma"
+     ],
+     [
+      "Treat",
+      "Cover strep, for example with cephalexin"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-cv-03",
+  "palette": 1,
+  "caption": "Flashcard CV-03 (Cardiology): What is the classic symptom triad of severe aortic stenosis? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 CARDIOLOGY",
+    "title": "What is the classic symptom triad of severe aortic stenosis?",
+    "sub": "Card CV-03 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 CV-03",
+    "title": "Answer",
+    "text": "Angina, syncope, and heart failure",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Heart failure",
+      "Often shows up as exertional dyspnea"
+     ],
+     [
+      "Murmur",
+      "Crescendo decrescendo systolic, radiates to the carotids"
+     ],
+     [
+      "Next",
+      "Echocardiogram. Symptoms mean valve replacement evaluation"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-ne-03",
+  "palette": 2,
+  "caption": "Flashcard NE-03 (Neurology): A third nerve palsy with a dilated pupil should make you fear what? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 NEUROLOGY",
+    "title": "A third nerve palsy with a dilated pupil should make you fear what?",
+    "sub": "Card NE-03 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 NE-03",
+    "title": "Answer",
+    "text": "Posterior communicating artery aneurysm",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Eye",
+      "Down and out with ptosis"
+     ],
+     [
+      "Why the pupil",
+      "Pupil fibers run on the outside of the nerve, so compression hits them"
+     ],
+     [
+      "Next",
+      "Urgent vascular imaging"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-ob-03",
+  "palette": 3,
+  "caption": "Flashcard OB-03 (Ob/Gyn): What is the most common cause of postpartum hemorrhage? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 OB/GYN",
+    "title": "What is the most common cause of postpartum hemorrhage?",
+    "sub": "Card OB-03 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 OB-03",
+    "title": "Answer",
+    "text": "Uterine atony",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Exam",
+      "Soft, boggy uterus"
+     ],
+     [
+      "First step",
+      "Uterine massage and oxytocin"
+     ],
+     [
+      "The 4 Ts",
+      "Tone, trauma, tissue, thrombin"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-to-02",
+  "palette": 4,
+  "caption": "Flashcard TO-02 (Toxicology): What is the rescue drug for methotrexate toxicity? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 TOXICOLOGY",
+    "title": "What is the rescue drug for methotrexate toxicity?",
+    "sub": "Card TO-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 TO-02",
+    "title": "Answer",
+    "text": "Leucovorin",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Why",
+      "It is an active folate that skips the blocked enzyme"
+     ],
+     [
+      "Also",
+      "Glucarpidase for high levels with kidney injury"
+     ],
+     [
+      "Watch",
+      "Mucositis, low blood counts, kidney injury"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-en-03",
+  "palette": 5,
+  "caption": "Flashcard EN-03 (Endocrine): What is the most common cause of primary adrenal insufficiency in high income countries? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 ENDOCRINE",
+    "title": "What is the most common cause of primary adrenal insufficiency in high income countries?",
+    "sub": "Card EN-03 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 EN-03",
+    "title": "Answer",
+    "text": "Autoimmune adrenalitis",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Clues",
+      "Fatigue, hypotension, hyperpigmentation"
+     ],
+     [
+      "Labs",
+      "Low sodium, high potassium, low cortisol, high ACTH"
+     ],
+     [
+      "Crisis",
+      "Give hydrocortisone and fluids. Do not wait"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-pe-02",
+  "palette": 0,
+  "caption": "Flashcard PE-02 (Pediatrics): What most often leads to cardiac arrest in children? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 PEDIATRICS",
+    "title": "What most often leads to cardiac arrest in children?",
+    "sub": "Card PE-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 PE-02",
+    "title": "Answer",
+    "text": "Respiratory failure or shock",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Contrast",
+      "Adults more often have a primary cardiac cause"
+     ],
+     [
+      "So",
+      "Airway and breathing come early and matter most"
+     ],
+     [
+      "Catch it",
+      "Act on work of breathing and poor perfusion before arrest"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-or-02",
+  "palette": 1,
+  "caption": "Flashcard OR-02 (Orthopedics): Which direction does the shoulder most often dislocate, and which nerve is at risk? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 ORTHOPEDICS",
+    "title": "Which direction does the shoulder most often dislocate, and which nerve is at risk?",
+    "sub": "Card OR-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 OR-02",
+    "title": "Answer",
+    "text": "Anterior, with axillary nerve injury",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Posture",
+      "Arm held slightly abducted and externally rotated"
+     ],
+     [
+      "Check",
+      "Sensation over the lateral shoulder, before and after reduction"
+     ],
+     [
+      "Posterior",
+      "Think seizure or electric shock"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-he-03",
+  "palette": 2,
+  "caption": "Flashcard HE-03 (Hematology): Which electrolyte drops during massive transfusion because of citrate? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 HEMATOLOGY",
+    "title": "Which electrolyte drops during massive transfusion because of citrate?",
+    "sub": "Card HE-03 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 HE-03",
+    "title": "Answer",
+    "text": "Calcium",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Why",
+      "Citrate preservative binds ionized calcium"
+     ],
+     [
+      "Matters",
+      "Low calcium hurts clotting and cardiac contractility"
+     ],
+     [
+      "Do",
+      "Check ionized calcium often and replace it"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-gi-04",
+  "palette": 3,
+  "caption": "Flashcard GI-04 (Gastroenterology): What is the most common cause of major lower GI bleeding in adults? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 GASTROENTEROLOGY",
+    "title": "What is the most common cause of major lower GI bleeding in adults?",
+    "sub": "Card GI-04 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 GI-04",
+    "title": "Answer",
+    "text": "Diverticulosis",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Classic",
+      "Sudden, painless, large volume bright red blood"
+     ],
+     [
+      "Course",
+      "Often stops on its own"
+     ],
+     [
+      "Do not forget",
+      "A brisk upper GI bleed can look the same"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-de-02",
+  "palette": 4,
+  "caption": "Flashcard DE-02 (Dermatology): What is the most common infectious trigger of erythema multiforme? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 DERMATOLOGY",
+    "title": "What is the most common infectious trigger of erythema multiforme?",
+    "sub": "Card DE-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 DE-02",
+    "title": "Answer",
+    "text": "Herpes simplex virus",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Lesion",
+      "Target lesions, often on hands and arms"
+     ],
+     [
+      "Type",
+      "HSV 1 most often"
+     ],
+     [
+      "Do not confuse",
+      "SJS causes skin detachment and is usually drug related"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-pu-02",
+  "palette": 5,
+  "caption": "Flashcard PU-02 (Pulmonology): In massive hemoptysis, which vessels usually bleed? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 PULMONOLOGY",
+    "title": "In massive hemoptysis, which vessels usually bleed?",
+    "sub": "Card PU-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 PU-02",
+    "title": "Answer",
+    "text": "Bronchial arteries",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "How often",
+      "About 90 percent of severe cases needing treatment"
+     ],
+     [
+      "Position",
+      "Bleeding side down"
+     ],
+     [
+      "Definitive",
+      "Bronchial artery embolization"
+     ]
+    ]
+   }
+  ]
  }
 ]
