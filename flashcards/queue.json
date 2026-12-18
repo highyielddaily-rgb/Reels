@@ -247,9 +247,9 @@
       "https://raw.githubusercontent.com/highyielddaily-rgb/Reels/main/carousels/fc-ob-02/fc-ob-02-2.jpg",
       "https://raw.githubusercontent.com/highyielddaily-rgb/Reels/main/carousels/fc-ob-02/fc-ob-02-3.jpg"
     ],
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18108785135562559",
+    "posted_at": "2026-12-18"
   },
   {
     "id": "fc-pe-01",
