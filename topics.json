@@ -2425,9 +2425,10 @@
     ],
     "caption": "Think dialysis when these do not respond to medical therapy or are dangerous on arrival: acidosis, electrolytes (mainly high potassium), ingestions, overload, and uremia.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 3,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18586835053077370",
+    "posted_at": "2026-12-22",
+    "posted_slot": "1000"
   },
   {
     "id": "hypok_ecg",
