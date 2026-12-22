@@ -2437,5 +2437,629 @@
     "posted": false,
     "media_id": null,
     "posted_at": null
+  },
+  {
+    "id": "dka_k",
+    "tag": "ENDOCRINE",
+    "line": "Check the potassium before you start insulin in DKA.",
+    "sub": "Low potassium first, then insulin.",
+    "points": [
+      [
+        "K under 3.5",
+        "Replace potassium, postpone insulin"
+      ],
+      [
+        "K above 3.5",
+        "Start insulin"
+      ],
+      [
+        "Why",
+        "Insulin drives potassium into cells"
+      ]
+    ],
+    "caption": "The 2024 ADA consensus says if potassium is under 3.5 mmol/L at presentation, start replacement and postpone insulin until it is above 3.5. Starting insulin first can drop potassium further.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "ottawaankle",
+    "tag": "EMERGENCY MEDICINE",
+    "line": "Ottawa ankle rules: who can skip the x-ray?",
+    "sub": "Meet none of these and no ankle or foot film is needed.",
+    "points": [
+      [
+        "Malleolus",
+        "Tenderness at the posterior 6 cm or tip of either malleolus"
+      ],
+      [
+        "Midfoot",
+        "Tenderness at the navicular or base of the 5th metatarsal"
+      ],
+      [
+        "Walking",
+        "Cannot take 4 steps right after injury and in the ED"
+      ]
+    ],
+    "caption": "Ankle pain plus bone tenderness at the malleolus, or midfoot pain plus tenderness at the navicular or 5th metatarsal base, or inability to take 4 steps, means x-ray is indicated. If none apply, no x-ray is needed.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "wellspe",
+    "tag": "PULMONOLOGY",
+    "line": "Wells score for PE: over 4 means PE likely.",
+    "sub": "Two tier version. 4 or less is PE unlikely.",
+    "points": [
+      [
+        "3 points",
+        "Signs of DVT, or PE as likely or more likely than another diagnosis"
+      ],
+      [
+        "1.5 points",
+        "HR over 100, prior PE or DVT, immobilized 3 days or surgery in 4 weeks"
+      ],
+      [
+        "1 point",
+        "Hemoptysis, active cancer"
+      ]
+    ],
+    "caption": "Add the points. Over 4 is PE likely, 0 to 4 is PE unlikely. In the unlikely group, a PERC negative or low risk workup can avoid imaging. See the carousel for the full pathway.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "qsofa",
+    "tag": "INFECTIOUS DISEASE",
+    "line": "qSOFA: three bedside points for sepsis risk.",
+    "sub": "Two or more flags a patient at higher risk of dying.",
+    "points": [
+      [
+        "R",
+        "Respiratory rate 22 or more"
+      ],
+      [
+        "A",
+        "Altered mentation"
+      ],
+      [
+        "S",
+        "Systolic BP 100 or less"
+      ]
+    ],
+    "caption": "qSOFA came from the Sepsis-3 definitions. A score of 2 or more was linked to a 3 to 14 fold increase in hospital mortality. It flags risk, it does not diagnose sepsis, so a low score should not delay treatment.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "heartscore",
+    "tag": "CARDIOLOGY",
+    "line": "HEART score: five parts, each 0 to 2.",
+    "sub": "Score 0 to 3 is low risk.",
+    "points": [
+      [
+        "H E",
+        "History, ECG"
+      ],
+      [
+        "A R",
+        "Age (under 45, 45 to 64, 65 or more), Risk factors"
+      ],
+      [
+        "T",
+        "Initial troponin"
+      ]
+    ],
+    "caption": "A HEART score of 0 to 3 carries roughly a 1 to 2 percent risk of a major cardiac event at 6 weeks (0.9 to 1.7 percent on MDCalc). Scores of 4 to 6 are about 12 to 17 percent, and 7 or more about 50 to 65 percent.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "pancdx",
+    "tag": "GASTROENTEROLOGY",
+    "line": "Acute pancreatitis needs 2 of 3 to make the diagnosis.",
+    "sub": "Imaging is not required if the other two are present.",
+    "points": [
+      [
+        "1",
+        "Upper abdominal pain"
+      ],
+      [
+        "2",
+        "Lipase or amylase over 3 times the upper limit"
+      ],
+      [
+        "3",
+        "Characteristic imaging"
+      ]
+    ],
+    "caption": "Per AAFP, diagnosis needs at least two of these three. Lipase over 3 times normal plus typical pain is enough, so skip the CT unless the diagnosis is unclear or the patient is not improving.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "orthostatics",
+    "tag": "CARDIOLOGY",
+    "line": "Orthostatic hypotension: drop of 20 systolic or 10 diastolic.",
+    "sub": "Within 3 minutes of standing.",
+    "caption": "Measure after the patient lies supine for at least 5 minutes, then recheck on standing. A sustained drop in systolic of 20 mm Hg or more, or diastolic of 10 mm Hg or more, within 3 minutes counts. Think volume loss, bleeding, and medications.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "hunter",
+    "tag": "TOXICOLOGY",
+    "line": "Hunter criteria: clonus is the key to serotonin syndrome.",
+    "sub": "On a serotonergic drug, any ONE of these.",
+    "points": [
+      [
+        "Clonus",
+        "Spontaneous clonus alone"
+      ],
+      [
+        "Plus agitation or sweating",
+        "Inducible clonus or ocular clonus"
+      ],
+      [
+        "Other",
+        "Tremor plus hyperreflexia, or hypertonia with temp over 38 C and clonus"
+      ]
+    ],
+    "caption": "The Hunter criteria are more sensitive and specific than Sternbach. Look at the legs for inducible clonus and watch the eyes for ocular clonus. Stop the serotonergic drugs and give supportive care.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "lemon",
+    "tag": "EMERGENCY MEDICINE",
+    "line": "LEMON: predict the difficult airway.",
+    "sub": "Run it before you push the drugs.",
+    "points": [
+      [
+        "L E",
+        "Look externally, Evaluate 3-3-2"
+      ],
+      [
+        "M",
+        "Mallampati"
+      ],
+      [
+        "O N",
+        "Obstruction, Neck mobility"
+      ]
+    ],
+    "caption": "LEMON is a quick screen for a difficult laryngoscopy. If several items are positive, plan your first attempt and your backup airway before induction.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "abcd2",
+    "tag": "NEUROLOGY",
+    "line": "ABCD2 score after a TIA.",
+    "sub": "Age, BP, Clinical features, Duration, Diabetes.",
+    "points": [
+      [
+        "A B",
+        "Age 60 or more (1), BP over 140 or 90 (1)"
+      ],
+      [
+        "C",
+        "Unilateral weakness (2), speech only (1)"
+      ],
+      [
+        "D D",
+        "Duration 60 min or more (2), 10 to 59 (1), Diabetes (1)"
+      ]
+    ],
+    "caption": "Two day stroke risk by score: 0 to 3 about 1 percent, 4 to 5 about 4 percent, 6 to 7 about 8 percent. A low score does not mean it is safe to ignore a TIA, so image the vessels and brain.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "psoas_obt",
+    "tag": "SURGERY",
+    "line": "Psoas and obturator signs in appendicitis.",
+    "sub": "They point to where the appendix is hiding.",
+    "points": [
+      [
+        "Psoas",
+        "Pain with hip extension: retrocecal appendix"
+      ],
+      [
+        "Obturator",
+        "Pain with internal rotation of the flexed hip: pelvic appendix"
+      ],
+      [
+        "Catch",
+        "Low sensitivity, a negative test does not rule it out"
+      ]
+    ],
+    "caption": "These signs are classically linked to a retrocecal and a pelvic appendix. They help when positive, but a negative test does not exclude appendicitis.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "courvoisier",
+    "tag": "GASTROENTEROLOGY",
+    "line": "Courvoisier sign: palpable, non tender gallbladder plus painless jaundice.",
+    "sub": "Think a tumor, not a stone.",
+    "caption": "This suggests non calculous, usually malignant biliary obstruction, typically pancreatic head cancer. Exceptions include Mirizzi syndrome and chronic pancreatitis. Sensitivity is low, so its absence means little.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "lidodose",
+    "tag": "EMERGENCY MEDICINE",
+    "line": "Lidocaine dosing for local anesthesia: 4.5 and 7 mg per kg.",
+    "sub": "Plain, then with epinephrine.",
+    "points": [
+      [
+        "Plain",
+        "About 4.5 mg/kg"
+      ],
+      [
+        "With epi",
+        "About 7 mg/kg"
+      ],
+      [
+        "Math",
+        "1 percent is 10 mg/mL"
+      ]
+    ],
+    "caption": "StatPearls lists a usual toxic dose of 4.5 mg/kg for plain lidocaine, with epinephrine raising it to 7 mg/kg. Calculate before drawing up for big lacerations, and think lipid emulsion if toxicity develops.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "adenosine",
+    "tag": "CARDIOLOGY",
+    "line": "Adenosine for SVT: 6 mg fast, then 12 mg.",
+    "sub": "Rapid push, then flush.",
+    "caption": "The 2025 AHA ACLS algorithm for regular narrow complex tachycardia: 6 mg rapid IV push followed by a saline flush, then 12 mg if needed. Use a large proximal vein and warn the patient about chest discomfort.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "refeeding",
+    "tag": "NUTRITION",
+    "line": "Refeeding syndrome: phosphate is the one that falls.",
+    "sub": "After feeding restarts in a malnourished patient.",
+    "points": [
+      [
+        "Hallmark",
+        "Low phosphate"
+      ],
+      [
+        "Also",
+        "Low potassium, magnesium, and calcium"
+      ],
+      [
+        "Risk",
+        "Alcohol use, anorexia, prolonged fasting, cancer"
+      ]
+    ],
+    "caption": "Feeding shifts electrolytes into cells and phosphate drops, often called the hallmark. Check phosphate, potassium, and magnesium in at risk patients before and after feeding starts.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "refeedplan",
+    "tag": "NUTRITION",
+    "line": "Refeeding prevention: thiamine first, then feed slowly.",
+    "sub": "For high risk patients.",
+    "caption": "A review of refeeding management advises thiamine supplementation before and during nutrition support, and starting feeds cautiously at 10 to 20 kcal/kg/day in high risk patients, while replacing and monitoring electrolytes.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "ptabscess",
+    "tag": "ENT",
+    "line": "Peritonsillar abscess: trismus plus a hot potato voice.",
+    "sub": "Uvular deviation is only in about half.",
+    "points": [
+      [
+        "Trismus",
+        "Nearly all cases"
+      ],
+      [
+        "Voice",
+        "Muffled, hypernasal, hot potato"
+      ],
+      [
+        "Uvula",
+        "Deviated away in about half"
+      ]
+    ],
+    "caption": "Look for a swollen tonsil with soft palate bulge. Treatment is needle aspiration or incision and drainage plus antibiotics. Don't forget airway checks.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "epistaxis",
+    "tag": "ENT",
+    "line": "Nosebleed first step: firm pressure for 10 to 15 minutes.",
+    "sub": "Without peeking.",
+    "caption": "AAFP advises firm continuous pressure on both nostrils below the nasal bones for 10 to 15 minutes without interruption. If it keeps bleeding, move to topical vasoconstrictor and packing.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "retdetach",
+    "tag": "OPHTHALMOLOGY",
+    "line": "Flashes, floaters, and a curtain over vision: retinal detachment.",
+    "sub": "Painless. Needs urgent ophthalmology.",
+    "caption": "Retinal detachment is painless and causes photopsias, new or changed floaters, and a curtain, veil, or grayness in the visual field. Refer for an urgent exam by ophthalmology.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "orbital",
+    "tag": "OPHTHALMOLOGY",
+    "line": "Orbital vs preseptal cellulitis: look at the eye movements.",
+    "sub": "Pain with movement is the red flag.",
+    "points": [
+      [
+        "Orbital",
+        "Painful eye movements, proptosis, impaired motion, decreased vision"
+      ],
+      [
+        "Preseptal",
+        "Globe not pushed forward"
+      ],
+      [
+        "Imaging",
+        "CT or MRI to exclude orbital involvement"
+      ]
+    ],
+    "caption": "Orbital cellulitis is an emergency and needs admission and broad antibiotics. Preseptal cellulitis keeps normal eye movement and no proptosis.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "flumazenil",
+    "tag": "TOXICOLOGY",
+    "line": "Flumazenil: not for the undifferentiated overdose.",
+    "sub": "Seizure risk.",
+    "points": [
+      [
+        "Avoid",
+        "Benzodiazepine dependent patients"
+      ],
+      [
+        "Avoid",
+        "Cyclic antidepressant or other proconvulsant coingestion"
+      ],
+      [
+        "Use",
+        "Pure benzodiazepine overdose in a naive patient"
+      ]
+    ],
+    "caption": "Flumazenil can precipitate seizures. If the ECG looks like cyclic antidepressant poisoning, do not give it. Supporting the airway is usually safer.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "fatembolism",
+    "tag": "ORTHOPEDICS",
+    "line": "Fat embolism syndrome: respiratory, neuro, petechiae.",
+    "sub": "About 24 to 72 hours after a long bone fracture.",
+    "points": [
+      [
+        "Lungs",
+        "Hypoxia, the most common finding"
+      ],
+      [
+        "Brain",
+        "Confusion, decreased consciousness"
+      ],
+      [
+        "Skin",
+        "Petechiae on axillae, neck, face, conjunctivae"
+      ]
+    ],
+    "caption": "The classic triad does not occur in everyone. Presentation is usually delayed 24 to 72 hours after injury. Treatment is supportive.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "osmgap",
+    "tag": "TOXICOLOGY",
+    "line": "Osmolar gap: measured minus calculated.",
+    "sub": "Over 15 suggests unmeasured osmoles.",
+    "points": [
+      [
+        "Calc",
+        "2 x Na + 1.15 x glucose/18 + BUN/2.8"
+      ],
+      [
+        "Raised by",
+        "Ethanol, methanol, isopropanol, ethylene glycol"
+      ],
+      [
+        "Mimics",
+        "Hyperlipidemia, CKD, myeloma"
+      ]
+    ],
+    "caption": "Traditionally a gap over 15 is the cutoff. About 97 percent of normal gaps fall between negative 10 and positive 10. A toxic alcohol late in the course can have a normal gap, so correlate clinically.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "tcabicarb",
+    "tag": "TOXICOLOGY",
+    "line": "TCA overdose: wide QRS or tall R in aVR means bicarbonate.",
+    "sub": "QRS over 100 ms.",
+    "points": [
+      [
+        "ECG",
+        "QRS over 100 ms, tall R wave in aVR"
+      ],
+      [
+        "Treat",
+        "IV sodium bicarbonate"
+      ],
+      [
+        "Goal",
+        "Serum pH 7.50 to 7.55"
+      ]
+    ],
+    "caption": "Sodium channel blockade is the problem. Flumazenil and physostigmine are contraindicated.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "eclampsiamg",
+    "tag": "OBSTETRICS",
+    "line": "Eclamptic seizure? Magnesium sulfate.",
+    "sub": "Treatment of choice.",
+    "caption": "AAFP calls magnesium sulfate the treatment of choice for eclamptic seizures, with a Cochrane review showing fewer recurrences than phenytoin. Plan delivery and BP control with obstetrics.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "scombroid",
+    "tag": "TOXICOLOGY",
+    "line": "Flushing and headache minutes after eating tuna or mahi mahi: scombroid.",
+    "sub": "Histamine, not an allergy.",
+    "caption": "Improperly refrigerated fish builds up histamine. Symptoms start within minutes to hours and include flushing, headache, and rash. Treatment is generally not needed, but antihistamines can help severe cases.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "crystals",
+    "tag": "RHEUMATOLOGY",
+    "line": "Gout vs pseudogout crystals under polarized light.",
+    "sub": "Shape and birefringence.",
+    "points": [
+      [
+        "Gout",
+        "Needle shaped, negatively birefringent urate"
+      ],
+      [
+        "Pseudogout",
+        "Rhomboid, weakly positively birefringent CPPD"
+      ],
+      [
+        "Always",
+        "Tap a hot joint to rule out infection"
+      ]
+    ],
+    "caption": "Crystals in the fluid do not exclude infection, so send a cell count and culture too.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "thompson",
+    "tag": "ORTHOPEDICS",
+    "line": "Thompson test for an Achilles rupture.",
+    "sub": "Squeeze the calf.",
+    "caption": "With the patient lying prone, squeeze the calf. No plantar flexion is a positive test and suggests Achilles tendon rupture.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "bppv",
+    "tag": "NEUROLOGY",
+    "line": "Posterior canal BPPV: Dix-Hallpike, then a repositioning maneuver.",
+    "sub": "Skip the meds and the scan.",
+    "points": [
+      [
+        "Test",
+        "Dix-Hallpike gives torsional, upbeating nystagmus"
+      ],
+      [
+        "Treat",
+        "Canalith repositioning, such as Epley"
+      ],
+      [
+        "Avoid",
+        "Routine vestibular suppressants and imaging"
+      ]
+    ],
+    "caption": "The 2017 AAO-HNSF guideline says do not routinely give vestibular suppressants such as antihistamines or benzodiazepines, and avoid imaging unless there are signs that do not fit BPPV.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "bronchiolitis",
+    "tag": "PEDIATRICS",
+    "line": "Bronchiolitis: diagnose clinically and treat supportively.",
+    "sub": "Under the AAP guideline.",
+    "points": [
+      [
+        "Diagnose",
+        "History and exam"
+      ],
+      [
+        "Don't give",
+        "Albuterol, epinephrine, systemic steroids"
+      ],
+      [
+        "Don't routinely",
+        "Order chest x ray or labs"
+      ]
+    ],
+    "caption": "The 2014 AAP guideline summarized by AAFP advises against bronchodilators and steroids. If the infant can't drink, give nasogastric or IV fluids.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
   }
 ]
