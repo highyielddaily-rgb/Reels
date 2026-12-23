@@ -307,9 +307,9 @@
       "https://raw.githubusercontent.com/highyielddaily-rgb/Reels/main/carousels/fc-cv-03/fc-cv-03-2.jpg",
       "https://raw.githubusercontent.com/highyielddaily-rgb/Reels/main/carousels/fc-cv-03/fc-cv-03-3.jpg"
     ],
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18197653726410679",
+    "posted_at": "2026-12-23"
   },
   {
     "id": "fc-ne-03",
