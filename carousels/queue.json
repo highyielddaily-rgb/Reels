@@ -473,9 +473,9 @@
       "https://raw.githubusercontent.com/highyielddaily-rgb/Reels/main/carousels/ftw-central-lines/ftw-central-lines-8.jpg",
       "https://raw.githubusercontent.com/highyielddaily-rgb/Reels/main/carousels/ftw-central-lines/ftw-central-lines-9.jpg"
     ],
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18084949889402874",
+    "posted_at": "2026-12-23"
   },
   {
     "id": "stroke-algorithm",
