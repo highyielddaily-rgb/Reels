@@ -2567,9 +2567,10 @@
     ],
     "caption": "A HEART score of 0 to 3 carries roughly a 1 to 2 percent risk of a major cardiac event at 6 weeks (0.9 to 1.7 percent on MDCalc). Scores of 4 to 6 are about 12 to 17 percent, and 7 or more about 50 to 65 percent.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 3,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "17910322623355040",
+    "posted_at": "2026-12-23",
+    "posted_slot": "1000"
   },
   {
     "id": "pancdx",
