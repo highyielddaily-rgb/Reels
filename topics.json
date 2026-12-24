@@ -2759,9 +2759,10 @@
     "sub": "Rapid push, then flush.",
     "caption": "The 2025 AHA ACLS algorithm for regular narrow complex tachycardia: 6 mg rapid IV push followed by a saline flush, then 12 mg if needed. Use a large proximal vein and warn the patient about chest discomfort.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 0,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "17997890682063101",
+    "posted_at": "2026-12-24",
+    "posted_slot": "1700"
   },
   {
     "id": "refeeding",
