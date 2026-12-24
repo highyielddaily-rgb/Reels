@@ -688,5 +688,235 @@
   },
   "takeaway": "Before thrombolysis, BP must be under 185/110. Without lytics, treat only above 220/120.",
   "kind": "Step 2, neurology"
+ },
+ {
+  "id": "q_pe_unstable_lysis",
+  "tag": "STEP 2 · EMERGENCY MEDICINE",
+  "palette": 2,
+  "stem": "A 62 year old woman has sudden dyspnea and syncope 5 days after a knee replacement. BP is 78/50, HR 124, SpO2 88% on room air. Bedside echo shows a dilated, hypokinetic right ventricle. PE is suspected and she is not improving with fluids. What is the best treatment?",
+  "options": {
+   "A": "Prophylactic dose enoxaparin and observation",
+   "B": "Systemic thrombolysis with alteplase (100 mg over 2 hours)",
+   "C": "Emergency surgical embolectomy as first choice",
+   "D": "Start oral apixaban",
+   "E": "Stable enough for CT, then decide on treatment"
+  },
+  "correct": "B",
+  "why": {
+   "A": "Prophylactic dosing is not treatment for a high risk PE.",
+   "B": "Sustained hypotension (SBP below 90) defines high risk PE, the clearest indication for systemic fibrinolysis. Alteplase is 100 mg IV over 2 hours.",
+   "C": "Surgical embolectomy, catheter thrombectomy and mechanical circulatory support are alternatives when fibrinolysis is contraindicated or fails.",
+   "D": "Oral anticoagulation is too slow for a patient in shock.",
+   "E": "She is hypotensive and failing resuscitation. Treat on the clinical picture and bedside echo rather than wait for imaging."
+  },
+  "takeaway": "High risk PE (sustained SBP below 90) means systemic fibrinolysis unless contraindicated. Alteplase 100 mg IV over 2 hours.",
+  "kind": "Step 2, emergency medicine"
+ },
+ {
+  "id": "q_sah_ct_lp",
+  "tag": "STEP 2 · NEUROLOGY",
+  "palette": 3,
+  "stem": "A 38 year old man had a sudden severe headache that peaked within seconds while lifting weights. He came to the ED 24 hours later. The headache is still bad. Neuro exam is normal. Noncontrast head CT is read as normal. What is the best next step?",
+  "options": {
+   "A": "Discharge with a triptan for migraine",
+   "B": "Lumbar puncture for red cells and xanthochromia",
+   "C": "Start alteplase",
+   "D": "Repeat the head CT in 24 hours",
+   "E": "Reassure, because CT excluded the diagnosis"
+  },
+  "correct": "B",
+  "why": {
+   "A": "Do not call it migraine until subarachnoid hemorrhage is excluded.",
+   "B": "If SAH is suspected but not seen on neuroimaging, lumbar puncture is performed. CSF with numerous RBCs or xanthochromia suggests SAH.",
+   "C": "Thrombolysis has no role in a suspected bleed.",
+   "D": "Waiting does not answer the question. CT is most sensitive early, within 6 hours of onset, and this CT was done at 24 hours.",
+   "E": "A normal CT only rules SAH out when it is done within 6 hours of onset. Here it was done late."
+  },
+  "takeaway": "Thunderclap headache with a negative CT beyond 6 hours of onset needs an LP. Look for RBCs and xanthochromia.",
+  "kind": "Step 2, neurology"
+ },
+ {
+  "id": "q_angle_closure",
+  "tag": "STEP 2 · OPHTHALMOLOGY",
+  "palette": 4,
+  "stem": "A 66 year old farsighted woman has severe right eye pain, headache and vomiting that began in a dim room. She sees halos around lights. The eye is red with a hazy cornea and a fixed, mid dilated pupil. Intraocular pressure is 58 mm Hg. What is the best next step?",
+  "options": {
+   "A": "Dilate the pupil to examine the retina",
+   "B": "Topical timolol and brimonidine plus acetazolamide, then urgent ophthalmology for laser iridotomy",
+   "C": "Topical atropine for comfort",
+   "D": "CT head for cluster headache",
+   "E": "Oral antiemetic and clinic follow up next week"
+  },
+  "correct": "B",
+  "why": {
+   "A": "Mydriasis can push the iris into the angle and precipitate or worsen angle closure.",
+   "B": "Lower the pressure with timolol, brimonidine and acetazolamide. Pilocarpine is also used, but miotics are often ineffective when IOP is above 40 to 50. Definitive treatment is laser peripheral iridotomy.",
+   "C": "Atropine dilates the pupil and makes angle closure worse.",
+   "D": "Headache with nausea and vomiting can mimic a neurologic problem, so examine the eyes. This picture is an eye emergency.",
+   "E": "This is vision threatening. IOP of 58 needs treatment now."
+  },
+  "takeaway": "Painful red eye, halos, fixed mid dilated pupil, IOP 40 to 80: angle closure. Lower IOP, avoid dilating drops, then laser iridotomy.",
+  "kind": "Step 2, ophthalmology"
+ },
+ {
+  "id": "q_thyroid_storm_ptu",
+  "tag": "STEP 2 · ENDOCRINOLOGY",
+  "palette": 5,
+  "stem": "A 31 year old woman with Graves disease stopped her medications and now has fever of 40 C, HR 150 in atrial fibrillation, agitation and vomiting. Thyroid storm is diagnosed. Which drug should be given before iodine solution?",
+  "options": {
+   "A": "Propylthiouracil",
+   "B": "Radioactive iodine (I-131)",
+   "C": "Levothyroxine",
+   "D": "Aspirin",
+   "E": "Urgent thyroidectomy"
+  },
+  "correct": "A",
+  "why": {
+   "A": "Propylthiouracil 600 mg orally is given before iodine, then 200 to 400 mg every 6 to 8 hours. Add propranolol and a glucocorticoid such as hydrocortisone.",
+   "B": "Radioactive iodine ablation is definitive therapy used after the crisis, not in the acute setting.",
+   "C": "Thyroid hormone would worsen thyrotoxicosis.",
+   "D": "Aspirin does not block thyroid hormone synthesis and is not the thionamide step.",
+   "E": "Surgery is definitive treatment after the crisis is controlled."
+  },
+  "takeaway": "Thyroid storm: PTU first, then iodine. Add propranolol, a steroid, fluids, cooling and treat the trigger.",
+  "kind": "Step 2, endocrinology"
+ },
+ {
+  "id": "q_adrenal_crisis",
+  "tag": "STEP 2 · ENDOCRINOLOGY",
+  "palette": 0,
+  "stem": "A 45 year old woman with hyperpigmented skin has vomiting, abdominal pain and dizziness. BP is 70/40 and does not improve after a first liter. Na is 124 and K is 5.9. Adrenal crisis is suspected. What is the best next step?",
+  "options": {
+   "A": "Cosyntropin stimulation test first, then steroids",
+   "B": "Hydrocortisone 100 mg IV bolus and rapid isotonic saline",
+   "C": "Norepinephrine alone",
+   "D": "Oral fludrocortisone",
+   "E": "Levothyroxine"
+  },
+  "correct": "B",
+  "why": {
+   "A": "Diagnostic tests should never delay treatment of a suspected adrenal crisis. Draw paired cortisol and ACTH, but treat immediately.",
+   "B": "Give hydrocortisone 100 mg IV or IM bolus, then 200 mg per 24 hours by infusion, with about 1 liter of isotonic saline in the first hour.",
+   "C": "Pressors alone do not replace the missing cortisol.",
+   "D": "Oral therapy is not the emergency treatment of crisis.",
+   "E": "Thyroid hormone does not treat adrenal crisis."
+  },
+  "takeaway": "Suspected adrenal crisis: hydrocortisone 100 mg IV plus saline now. Do not wait for cortisol or ACTH.",
+  "kind": "Step 2, endocrinology"
+ },
+ {
+  "id": "q_sulfonylurea_octreotide",
+  "tag": "STEP 2 · TOXICOLOGY",
+  "palette": 1,
+  "stem": "A 72 year old man on glipizide with kidney injury is found confused with glucose 38. D50 corrects it to 110. Two hours later glucose is 41 again, and this is his third episode. What is the best next step?",
+  "options": {
+   "A": "Octreotide 50 mcg subcutaneously and admit for observation",
+   "B": "Continuous dextrose infusion alone",
+   "C": "Discharge once glucose is normal and he is eating",
+   "D": "Hydrocortisone 100 mg IV",
+   "E": "Repeat D50 only if symptomatic and send home"
+  },
+  "correct": "A",
+  "why": {
+   "A": "Sulfonylureas stimulate insulin release, so hypoglycemia recurs. Octreotide blocks that release. Adult dose is 50 mcg SC or IV, repeated every 6 hours.",
+   "B": "Recurrent hypoglycemia (more than 3 episodes) should prompt octreotide rather than starting a dextrose infusion.",
+   "C": "Observe after octreotide. Discharge only after normal fingersticks for 24 hours after the last dose.",
+   "D": "Steroids do not treat sulfonylurea hypoglycemia.",
+   "E": "Recurrence is expected, so he needs observation and an antidote, not discharge."
+  },
+  "takeaway": "Recurrent sulfonylurea hypoglycemia: octreotide 50 mcg, then observe. Dextrose alone keeps fueling the insulin.",
+  "kind": "Step 2, toxicology"
+ },
+ {
+  "id": "q_cyanide_hydroxo",
+  "tag": "STEP 2 · TOXICOLOGY",
+  "palette": 2,
+  "stem": "A 34 year old man is pulled from an enclosed apartment fire with soot in his nostrils. GCS is 8, BP is 80/50 and lactate is 11 mmol/L. Which antidote is preferred for suspected cyanide poisoning?",
+  "options": {
+   "A": "Hydroxocobalamin 5 g IV",
+   "B": "Sodium nitrite",
+   "C": "Hyperbaric oxygen alone",
+   "D": "Naloxone",
+   "E": "N-acetylcysteine"
+  },
+  "correct": "A",
+  "why": {
+   "A": "Hydroxocobalamin is the preferred antidote. Adult dose is 5 g IV over 15 minutes. Cyanide blocks cytochrome oxidase, halting oxidative phosphorylation.",
+   "B": "Nitrite creates methemoglobin, another potentially life threatening problem, and is part of the slower alternative regimen with thiosulfate.",
+   "C": "Oxygen is given too, but a lactate above 10 mmol/L suggests cyanide, which needs an antidote.",
+   "D": "Naloxone treats opioid toxicity, not smoke inhalation.",
+   "E": "N-acetylcysteine is the acetaminophen antidote."
+  },
+  "takeaway": "Smoke inhalation with altered mental status, hypotension and lactate above 10: think cyanide. Hydroxocobalamin 5 g IV.",
+  "kind": "Step 2, toxicology"
+ },
+ {
+  "id": "q_variceal_bleed",
+  "tag": "STEP 2 · GASTROENTEROLOGY",
+  "palette": 3,
+  "stem": "A 55 year old man with alcohol related cirrhosis vomits bright red blood. BP is 85/50, HR 120. Two large bore IVs are placed. Along with careful resuscitation, which regimen is most appropriate?",
+  "options": {
+   "A": "IV octreotide and ceftriaxone, then endoscopy",
+   "B": "Start propranolol",
+   "C": "Large volume crystalloid until BP is normal",
+   "D": "PPI infusion alone with outpatient endoscopy",
+   "E": "Aggressive plasma to normalize the INR before anything else"
+  },
+  "correct": "A",
+  "why": {
+   "A": "Octreotide is given as a bolus then infusion for 3 to 5 days after endoscopy. Antibiotic prophylaxis such as ceftriaxone is given, and endoscopy confirms the source and treats it.",
+   "B": "Beta blockers should be stopped in active hemorrhage with hypotension.",
+   "C": "Large volumes in patients who are not hypovolemic may promote variceal bleeding.",
+   "D": "Endoscopy is critical and cannot wait for an outpatient visit.",
+   "E": "Plasma should be given cautiously. It is not the first priority."
+  },
+  "takeaway": "Variceal bleed: octreotide, antibiotics, careful resuscitation and endoscopy. Avoid over-resuscitation.",
+  "kind": "Step 2, gastroenterology"
+ },
+ {
+  "id": "q_pericarditis_colchicine",
+  "tag": "STEP 2 · CARDIOLOGY",
+  "palette": 4,
+  "stem": "A 28 year old man has sharp chest pain that is worse lying flat and better leaning forward after a viral illness. ECG shows diffuse ST elevation with PR depression, and a friction rub is heard. He is hemodynamically stable. What is the best initial treatment?",
+  "options": {
+   "A": "Ibuprofen plus colchicine",
+   "B": "Prednisone alone",
+   "C": "Heparin and cardiac catheterization",
+   "D": "Alteplase",
+   "E": "Pericardiocentesis"
+  },
+  "correct": "A",
+  "why": {
+   "A": "Aspirin or an NSAID with gastroprotection plus colchicine is first line therapy for acute pericarditis.",
+   "B": "Low dose corticosteroids are considered when NSAIDs and colchicine are contraindicated or fail, not as first line.",
+   "C": "Diffuse ST elevation with PR depression is a STEMI mimic, not a single coronary territory.",
+   "D": "Thrombolysis is for STEMI, and bleeding into the pericardium is a risk.",
+   "E": "Drainage is for tamponade or a large effusion, and he is stable."
+  },
+  "takeaway": "Pericarditis: NSAID or aspirin plus colchicine. Steroids only if those fail or cannot be used.",
+  "kind": "Step 2, cardiology"
+ },
+ {
+  "id": "q_co_poisoning_cooximetry",
+  "tag": "STEP 2 · TOXICOLOGY",
+  "palette": 5,
+  "stem": "In winter, a 40 year old woman and her two children have headache, nausea and confusion. SpO2 is 99% on room air. A space heater was running all night. What is the best next step?",
+  "options": {
+   "A": "Reassure, since SpO2 is normal",
+   "B": "Venous co-oximetry for carboxyhemoglobin and 100% oxygen by non-rebreather",
+   "C": "Arterial blood gas PaO2 alone",
+   "D": "Nasal cannula at 2 L/min",
+   "E": "CT head only"
+  },
+  "correct": "B",
+  "why": {
+   "A": "The pulse oximeter cannot tell oxyhemoglobin from carboxyhemoglobin, so the SpO2 is falsely reassuring.",
+   "B": "Measure carboxyhemoglobin with a CO-oximeter (venous is fine) and give 100% oxygen. Half life of CO is about 4.5 hours on room air, 1.5 hours on 100% oxygen, and 20 minutes in a hyperbaric chamber.",
+   "C": "ABG and pulse oximetry, alone or combined, are inadequate to diagnose CO poisoning.",
+   "D": "Low flow oxygen is not enough. Treatment is 100% oxygen by non-rebreather.",
+   "E": "Imaging does not address the diagnosis or the treatment."
+  },
+  "takeaway": "Normal SpO2 does not exclude CO poisoning. Order co-oximetry and give 100% oxygen. Normal levels late do not exclude toxicity.",
+  "kind": "Step 2, toxicology"
  }
 ]
