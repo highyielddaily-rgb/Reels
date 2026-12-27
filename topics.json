@@ -3091,5 +3091,527 @@
     "posted": false,
     "media_id": null,
     "posted_at": null
+  },
+  {
+    "id": "dope",
+    "tag": "CRITICAL CARE",
+    "line": "Intubated patient crashing? Think DOPE.",
+    "sub": "Check the tube before the drugs.",
+    "points": [
+      [
+        "D",
+        "Displaced tube"
+      ],
+      [
+        "O",
+        "Obstruction of the tube or circuit"
+      ],
+      [
+        "P",
+        "Pneumothorax"
+      ],
+      [
+        "E",
+        "Equipment failure, such as a vent problem or disconnect"
+      ]
+    ],
+    "caption": "Work through this list when an intubated patient deteriorates. Some versions add S for stacked breaths, which matters in asthma.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "corneal",
+    "tag": "OPHTHALMOLOGY",
+    "line": "Corneal abrasion: do not patch.",
+    "sub": "Patching does not help.",
+    "caption": "AAFP gives this a grade A recommendation: patching does not improve pain and can delay healing. Topical anesthetics are fine for the exam, but should not be prescribed because repeated use is toxic to the corneal epithelium.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "cha2ds2",
+    "tag": "CARDIOLOGY",
+    "line": "CHA2DS2-VASc: only age 75 or older and prior stroke or TIA score 2.",
+    "sub": "Everything else is 1 point.",
+    "points": [
+      [
+        "2 points",
+        "Age 75 or older, prior stroke or TIA"
+      ],
+      [
+        "1 point",
+        "Heart failure, hypertension, diabetes, vascular disease, age 65 to 74, female sex"
+      ]
+    ],
+    "caption": "The score estimates stroke risk in atrial fibrillation. Total the points, then decide on anticoagulation with the full risk and bleeding picture.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "gcchlam",
+    "tag": "INFECTIOUS DISEASE",
+    "line": "Gonorrhea: ceftriaxone once. Chlamydia: doxycycline for a week.",
+    "sub": "2021 CDC guidelines.",
+    "points": [
+      [
+        "Gonorrhea",
+        "Ceftriaxone 500 mg IM once (1 g if 300 lb or more)"
+      ],
+      [
+        "Chlamydia",
+        "Doxycycline 100 mg twice daily for 7 days"
+      ]
+    ],
+    "caption": "This follows the 2021 CDC guidelines as summarized by AAFP. Gonorrhea no longer needs azithromycin or doxycycline co treatment.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "salterharris",
+    "tag": "ORTHOPEDICS",
+    "line": "Salter Harris fractures: SALTR.",
+    "sub": "Growth plate injuries.",
+    "points": [
+      [
+        "I and II",
+        "Straight across the plate, or Above it (II is most common)"
+      ],
+      [
+        "III and IV",
+        "Lower, below the plate, or Through plate, metaphysis, and epiphysis"
+      ],
+      [
+        "V",
+        "Rammed, a crushed plate (least common)"
+      ]
+    ],
+    "caption": "Merck uses this mnemonic for the five physeal fracture types. Always think about the growth plate when a child has bony tenderness.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "toxskin",
+    "tag": "TOXICOLOGY",
+    "line": "Hot and sweaty or hot and dry? Sympathomimetic vs anticholinergic.",
+    "sub": "Look at the skin.",
+    "points": [
+      [
+        "Sympathomimetic",
+        "Diaphoresis, hyperthermia"
+      ],
+      [
+        "Anticholinergic",
+        "Warm, dry skin"
+      ]
+    ],
+    "caption": "Skin is the quick bedside separator between these two toxidromes, per the Merck table of common toxic syndromes.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "pph4t",
+    "tag": "OBSTETRICS",
+    "line": "Postpartum hemorrhage: the 4 Ts.",
+    "sub": "Atony is the usual culprit.",
+    "points": [
+      [
+        "Tone",
+        "Uterine atony, about 70% of cases"
+      ],
+      [
+        "Trauma",
+        "Lacerations or uterine rupture"
+      ],
+      [
+        "Tissue",
+        "Retained placenta or clots"
+      ],
+      [
+        "Thrombin",
+        "Coagulation deficiency"
+      ]
+    ],
+    "caption": "StatPearls lists uterine atony as the most common cause of postpartum hemorrhage. Work through all four Ts while you resuscitate.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "iih",
+    "tag": "NEUROLOGY",
+    "line": "Headache with papilledema and normal imaging: check the opening pressure.",
+    "sub": "IIH needs over 25 cm H2O.",
+    "caption": "EyeWiki's criteria call for an opening pressure above 25 cm H2O with normal CSF composition and no mass, hydrocephalus, or vascular lesion on imaging. Acetazolamide is the first line medical treatment.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "wct",
+    "tag": "ECG PEARLS",
+    "line": "Wide complex tachycardia is VT about 80% of the time.",
+    "sub": "Unstable? Shock it.",
+    "caption": "StatPearls puts ventricular tachycardia at roughly 70 to 80% of wide complex tachycardias. Hemodynamically unstable VT is managed with direct current cardioversion, and IV amiodarone is added if it recurs.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "stone",
+    "tag": "UROLOGY",
+    "line": "Obstructing stone plus infection: drain first, treat the stone later.",
+    "sub": "A urology emergency.",
+    "caption": "The AUA guideline says to urgently drain the collecting system with a stent or nephrostomy tube, and delay stone treatment, when an obstructing stone comes with suspected infection.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "malrotation",
+    "tag": "PEDIATRICS",
+    "line": "Bilious vomiting in an infant is an emergency: think midgut volvulus.",
+    "sub": "Get films right away.",
+    "caption": "Merck says bilious emesis in an infant should be evaluated immediately, and midgut volvulus with malrotation requires immediate surgery. Plain abdominal radiographs are taken right away.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "copdniv",
+    "tag": "PULMONOLOGY",
+    "line": "COPD exacerbation with acidosis: start NIV.",
+    "sub": "pH under 7.35.",
+    "caption": "A Cochrane review summarized by AFP found noninvasive ventilation lowers intubation and mortality in hypercapnic respiratory failure from a COPD exacerbation. Guidelines recommend it for acute respiratory acidosis with pH under 7.35.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "tetanus",
+    "tag": "WOUND CARE",
+    "line": "Tetanus prophylaxis: dirty and major wounds get a lower bar.",
+    "sub": "CDC wound guidance.",
+    "points": [
+      [
+        "Clean, minor",
+        "Vaccine if last dose was 10 or more years ago. TIG never"
+      ],
+      [
+        "Dirty or major",
+        "Vaccine if last dose was 5 or more years ago"
+      ],
+      [
+        "Unknown or incomplete series",
+        "Vaccine for any wound, plus TIG if dirty or major"
+      ]
+    ],
+    "caption": "Assumes a patient with a completed primary series, unless stated. TIG is 250 international units IM.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "septalhem",
+    "tag": "ENT",
+    "line": "Nasal trauma: look for a septal hematoma.",
+    "sub": "Drain it urgently.",
+    "caption": "StatPearls says an expanding septal hematoma can cause cartilage necrosis and a saddle nose deformity. Drain it urgently, and give systemic antibiotics to prevent infection.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "hsts",
+    "tag": "CARDIAC ARREST",
+    "line": "PEA arrest: hunt the reversible causes, the Hs and Ts.",
+    "sub": "Fix what you find.",
+    "points": [
+      [
+        "Hs",
+        "Hypoxia, hypovolemia, acidosis, high or low potassium, hypothermia"
+      ],
+      [
+        "Ts",
+        "Toxins, tamponade, tension pneumothorax, thrombosis (pulmonary or coronary)"
+      ]
+    ],
+    "caption": "This is the Merck list of reversible causes. Hypoglycemia is another potential cause worth checking.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "carnett",
+    "tag": "GASTROENTEROLOGY",
+    "line": "Carnett sign separates abdominal wall pain from visceral pain.",
+    "sub": "Tense the muscles.",
+    "caption": "Tense the rectus muscles while pressing on the tender spot. Pain that stays the same or worsens suggests the abdominal wall rather than the abdominal cavity.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "scdpain",
+    "tag": "HEMATOLOGY",
+    "line": "Sickle cell pain crisis: analgesia within one hour.",
+    "sub": "ASH 2020.",
+    "caption": "ASH 2020 says pain should be assessed and medication given within one hour of arrival. Reassess every 30 to 60 minutes for additional doses.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "hzo",
+    "tag": "OPHTHALMOLOGY",
+    "line": "Vesicles on the tip of the nose: Hutchinson sign.",
+    "sub": "Think eye involvement.",
+    "caption": "EyeWiki defines Hutchinson sign as zoster lesions at the tip, side, or root of the nose. It is a strong predictor of ocular inflammation in herpes zoster ophthalmicus, so get an eye exam.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "chb",
+    "tag": "ECG PEARLS",
+    "line": "Complete heart block: atria and ventricles beat independently.",
+    "sub": "Atropine may not work. Pace.",
+    "caption": "In third degree block there is no conduction through the AV node, so P waves and QRS complexes march separately. Atropine may not work in second or third degree block, and external pacing is the priority.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "buttonbattery",
+    "tag": "PEDIATRICS",
+    "line": "Swallowed button battery? Honey buys time, not a cure.",
+    "sub": "It does not replace removal.",
+    "points": [
+      [
+        "Who",
+        "12 months or older"
+      ],
+      [
+        "When",
+        "Swallowed within the last 12 hours"
+      ],
+      [
+        "Dose",
+        "10 mL honey every 10 minutes, up to 6 doses"
+      ]
+    ],
+    "caption": "This follows the National Capital Poison Center guideline. Honey is not a substitute for immediate removal. Poison control: 1 800 222 1222.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "cric",
+    "tag": "PROCEDURES",
+    "line": "Can't intubate, can't oxygenate: cut the cricothyroid membrane.",
+    "sub": "Scalpel, finger, bougie.",
+    "points": [
+      [
+        "Find",
+        "Membrane between thyroid and cricoid cartilage"
+      ],
+      [
+        "Cut",
+        "Vertical skin incision, then horizontal through the membrane"
+      ],
+      [
+        "Tube",
+        "Bougie, then a 6.0 cuffed tube"
+      ],
+      [
+        "Confirm",
+        "Bag the patient and check end tidal CO2"
+      ]
+    ],
+    "caption": "Emergency cricothyroidotomy is indicated in any can't intubate, can't oxygenate scenario, per StatPearls.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "pid",
+    "tag": "GYNECOLOGY",
+    "line": "PID outpatient: IM ceftriaxone plus 14 days of doxycycline and metronidazole.",
+    "sub": "Three drugs.",
+    "points": [
+      [
+        "Ceftriaxone",
+        "IM, to cover gonorrhea"
+      ],
+      [
+        "Doxycycline",
+        "100 mg twice daily for 14 days"
+      ],
+      [
+        "Metronidazole",
+        "500 mg twice daily for 14 days"
+      ]
+    ],
+    "caption": "This follows the 2021 CDC guidelines as summarized by AAFP.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "clonidine",
+    "tag": "TOXICOLOGY",
+    "line": "Sleepy patient, small pupils, slow heart rate: think clonidine.",
+    "sub": "Naloxone may not fix it.",
+    "caption": "Clonidine toxicity classically gives drowsiness, miosis, and bradycardia. Naloxone is not always effective, so be ready to support the airway and breathing.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "asteriad",
+    "tag": "CARDIOLOGY",
+    "line": "Aortic stenosis triad: syncope, angina, exertional dyspnea.",
+    "sub": "SAD.",
+    "caption": "Merck calls this the classic triad of aortic stenosis. Exertional syncope in an older adult should make you listen for the murmur.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "periarrest",
+    "tag": "OBSTETRICS",
+    "line": "Maternal cardiac arrest: consider perimortem cesarean at 4 minutes.",
+    "sub": "Aim to deliver by 5.",
+    "caption": "StatPearls says to consider perimortem cesarean if resuscitation has not worked within 4 minutes, aiming for delivery within 5 minutes of arrest. It applies when the uterus is large enough to compromise circulation, not under 20 weeks.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "febrilesz",
+    "tag": "PEDIATRICS",
+    "line": "Simple febrile seizure needs all of these.",
+    "sub": "Otherwise it is complex.",
+    "points": [
+      [
+        "Duration",
+        "Under 15 minutes"
+      ],
+      [
+        "Type",
+        "Generalized"
+      ],
+      [
+        "Recurrence",
+        "Once in 24 hours, no prior neurologic problems"
+      ]
+    ],
+    "caption": "AAFP lists these features for a simple febrile seizure. A recurrence within 24 hours makes it complex.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "cordcomp",
+    "tag": "NEUROLOGY",
+    "line": "Suspected spinal cord compression: MRI immediately, dexamethasone early.",
+    "sub": "Then surgery or radiation.",
+    "caption": "Merck advises immediate MRI when available, and dexamethasone right away if compression causes deficits or pain, followed promptly by surgical decompression or radiation.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "hyphema",
+    "tag": "OPHTHALMOLOGY",
+    "line": "Hyphema: shield the eye, avoid NSAIDs, and call ophthalmology.",
+    "sub": "Screen for sickle cell.",
+    "points": [
+      [
+        "Protect",
+        "Eye shield at all times"
+      ],
+      [
+        "Avoid",
+        "NSAIDs, aspirin, anticoagulants"
+      ],
+      [
+        "Screen",
+        "Sickle cell disease or trait"
+      ],
+      [
+        "Call",
+        "Ophthalmology from the ED"
+      ]
+    ],
+    "caption": "Sources differ on how high to elevate the head of the bed, so follow your ophthalmology team.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "hivpep",
+    "tag": "INFECTIOUS DISEASE",
+    "line": "Needle stick or sexual exposure? Start HIV PEP early.",
+    "sub": "Within 72 hours.",
+    "points": [
+      [
+        "Start",
+        "As soon as possible, ideally within 24 hours, no later than 72"
+      ],
+      [
+        "Course",
+        "28 days of a three drug regimen"
+      ]
+    ],
+    "caption": "This follows the CDC clinical guidance for PEP.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "evertlid",
+    "tag": "OPHTHALMOLOGY",
+    "line": "Corneal abrasion? Evert the upper eyelid.",
+    "sub": "Hunt for a foreign body.",
+    "caption": "Fluorescein stains an abrasion green under cobalt blue light. AAFP says the upper eyelid should always be everted to find foreign bodies.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
   }
 ]
