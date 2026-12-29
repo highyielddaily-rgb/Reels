@@ -6540,5 +6540,497 @@
     ]
    }
   ]
+ },
+ {
+  "id": "fc-re-03",
+  "palette": 0,
+  "caption": "Flashcard RE-03 (Renal): Which urine sediment finding is classic for acute tubular necrosis? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 RENAL",
+    "title": "Which urine sediment finding is classic for acute tubular necrosis?",
+    "sub": "Card RE-03 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 RE-03",
+    "title": "Answer",
+    "text": "Muddy brown granular casts",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "FeNa",
+      "Above 2 percent in ATN, below 1 percent in prerenal azotemia"
+     ],
+     [
+      "Prerenal",
+      "Bland sediment or hyaline casts"
+     ],
+     [
+      "Caveat",
+      "FeNa is unreliable with CKD or recent diuretics"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-ps-02",
+  "palette": 1,
+  "caption": "Flashcard PS-02 (Psychiatry): What is the treatment of antipsychotic induced acute dystonia? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 PSYCHIATRY",
+    "title": "What is the treatment of antipsychotic induced acute dystonia?",
+    "sub": "Card PS-02 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 PS-02",
+    "title": "Answer",
+    "text": "IV or IM benztropine or diphenhydramine",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Response",
+      "Usually improves within 10 to 30 minutes"
+     ],
+     [
+      "Second line",
+      "Benzodiazepine if anticholinergic fails"
+     ],
+     [
+      "After",
+      "Continue oral anticholinergic for a short course"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-cv-04",
+  "palette": 2,
+  "caption": "Flashcard CV-04 (Cardiology): Which valve lesion classically causes a water hammer pulse? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 CARDIOLOGY",
+    "title": "Which valve lesion classically causes a water hammer pulse?",
+    "sub": "Card CV-04 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 CV-04",
+    "title": "Answer",
+    "text": "Aortic regurgitation",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Pulse",
+      "Abrupt upstroke and quick collapse (Corrigan)"
+     ],
+     [
+      "Pressures",
+      "Wide pulse pressure from low diastolic pressure"
+     ],
+     [
+      "Mayne sign",
+      "Diastolic drop over 15 mmHg with arm raised"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-or-03",
+  "palette": 3,
+  "caption": "Flashcard OR-03 (Orthopedics): What does the Ottawa ankle rule ask the patient to do? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 ORTHOPEDICS",
+    "title": "What does the Ottawa ankle rule ask the patient to do?",
+    "sub": "Card OR-03 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 OR-03",
+    "title": "Answer",
+    "text": "Walk four steps right after the injury and in the ED",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Plus",
+      "Bone tenderness at the malleolus, navicular, or base of the 5th metatarsal"
+     ],
+     [
+      "Accuracy",
+      "About 98 percent sensitive, so a negative rule rules out fracture"
+     ],
+     [
+      "Catch",
+      "Specificity only about 32 percent"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-id-05",
+  "palette": 4,
+  "caption": "Flashcard ID-05 (Infectious Disease): What is the antibiotic for erythema migrans in adults? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 INFECTIOUS DISEASE",
+    "title": "What is the antibiotic for erythema migrans in adults?",
+    "sub": "Card ID-05 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 ID-05",
+    "title": "Answer",
+    "text": "Doxycycline 100 mg twice daily for 10 to 14 days",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Alternatives",
+      "Amoxicillin or cefuroxime for 14 days"
+     ],
+     [
+      "Rash",
+      "Erythema migrans marks early Lyme disease"
+     ],
+     [
+      "Tip",
+      "Treat on the rash, no need to wait for serology"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-to-03",
+  "palette": 5,
+  "caption": "Flashcard TO-03 (Toxicology): What is the antidote for life threatening digoxin toxicity? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 TOXICOLOGY",
+    "title": "What is the antidote for life threatening digoxin toxicity?",
+    "sub": "Card TO-03 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 TO-03",
+    "title": "Answer",
+    "text": "Digoxin specific Fab fragments (DigiFab)",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Give for",
+      "Cardiac arrest, life threatening arrhythmia, or K above 5 in acute toxicity"
+     ],
+     [
+      "Not",
+      "Calcium is not the answer here, Fab is definitive"
+     ],
+     [
+      "Levels",
+      "Digoxin levels read unreliably after Fab"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-ob-04",
+  "palette": 0,
+  "caption": "Flashcard OB-04 (Ob/Gyn): Third trimester bleeding with a painful tender uterus suggests what? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 OB/GYN",
+    "title": "Third trimester bleeding with a painful tender uterus suggests what?",
+    "sub": "Card OB-04 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 OB-04",
+    "title": "Answer",
+    "text": "Placental abruption",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Hidden",
+      "Bleeding can be concealed or absent"
+     ],
+     [
+      "Pain",
+      "Pain and tenderness can be out of proportion to visible blood"
+     ],
+     [
+      "Rule",
+      "Rule out previa before any pelvic exam"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-ne-04",
+  "palette": 1,
+  "caption": "Flashcard NE-04 (Neurology): What are the three parts of the Cushing triad? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 NEUROLOGY",
+    "title": "What are the three parts of the Cushing triad?",
+    "sub": "Card NE-04 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 NE-04",
+    "title": "Answer",
+    "text": "Hypertension, bradycardia, irregular respirations",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Meaning",
+      "Late, ominous sign of impending herniation"
+     ],
+     [
+      "Why",
+      "The rise in BP tries to keep cerebral perfusion up"
+     ],
+     [
+      "Act",
+      "Treat as an emergency, call neurosurgery"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-gi-05",
+  "palette": 2,
+  "caption": "Flashcard GI-05 (Gastroenterology): What two factors cause about 80 percent of peptic ulcer disease and bleeding? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 GASTROENTEROLOGY",
+    "title": "What two factors cause about 80 percent of peptic ulcer disease and bleeding?",
+    "sub": "Card GI-05 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 GI-05",
+    "title": "Answer",
+    "text": "NSAIDs and H. pylori",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "PPI",
+      "Start a PPI at presentation, do not wait for endoscopy"
+     ],
+     [
+      "Scope",
+      "Urgent endoscopy within 24 hours after resuscitation"
+     ],
+     [
+      "Unstable",
+      "Resuscitate first"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-en-04",
+  "palette": 3,
+  "caption": "Flashcard EN-04 (Endocrine): What is the most common cause of hypothyroidism in the US? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 ENDOCRINE",
+    "title": "What is the most common cause of hypothyroidism in the US?",
+    "sub": "Card EN-04 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 EN-04",
+    "title": "Answer",
+    "text": "Hashimoto thyroiditis",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Antibody",
+      "Anti-TPO positive in over 90 percent"
+     ],
+     [
+      "Other",
+      "Anti-thyroglobulin positive in 50 to 80 percent"
+     ],
+     [
+      "Where",
+      "Typical of iodine sufficient regions"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-pe-03",
+  "palette": 4,
+  "caption": "Flashcard PE-03 (Pediatrics): What age range defines a febrile seizure? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 PEDIATRICS",
+    "title": "What age range defines a febrile seizure?",
+    "sub": "Card PE-03 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 PE-03",
+    "title": "Answer",
+    "text": "6 months to 5 years",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Fever",
+      "38 C or higher, no CNS infection"
+     ],
+     [
+      "Simple",
+      "Under 15 minutes, generalized, once in 24 hours"
+     ],
+     [
+      "Complex",
+      "15 minutes or more, focal, or recurs within 24 hours"
+     ]
+    ]
+   }
+  ]
+ },
+ {
+  "id": "fc-he-04",
+  "palette": 5,
+  "caption": "Flashcard HE-04 (Hematology): What is the next step for iron deficiency anemia in a man or postmenopausal woman? Swipe for the answer and a quick explanation.",
+  "slides": [
+   {
+    "type": "cover",
+    "tag": "FLASHCARD \u00b7 HEMATOLOGY",
+    "title": "What is the next step for iron deficiency anemia in a man or postmenopausal woman?",
+    "sub": "Card HE-04 \u00b7 Swipe for the answer"
+   },
+   {
+    "type": "final",
+    "tag": "ANSWER \u00b7 HE-04",
+    "title": "Answer",
+    "text": "Bidirectional endoscopy (EGD and colonoscopy)",
+    "cta": "",
+    "big": true
+   },
+   {
+    "type": "list",
+    "tag": "WHY",
+    "title": "Quick explanation",
+    "sub": "",
+    "items": [
+     [
+      "Why",
+      "Colon cancer in about 9 percent, upper GI cancer in about 2 percent"
+     ],
+     [
+      "Lab",
+      "Ferritin under 45 supports iron deficiency"
+     ],
+     [
+      "Also",
+      "Test for H. pylori and celiac disease"
+     ]
+    ]
+   }
+  ]
  }
 ]
