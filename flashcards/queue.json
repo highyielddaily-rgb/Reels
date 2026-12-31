@@ -403,9 +403,9 @@
       "https://raw.githubusercontent.com/highyielddaily-rgb/Reels/main/carousels/fc-gi-04/fc-gi-04-2.jpg",
       "https://raw.githubusercontent.com/highyielddaily-rgb/Reels/main/carousels/fc-gi-04/fc-gi-04-3.jpg"
     ],
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18124532617990915",
+    "posted_at": "2026-12-31"
   },
   {
     "id": "fc-de-02",
