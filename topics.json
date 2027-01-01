@@ -3609,9 +3609,10 @@
     ],
     "caption": "Sources differ on how high to elevate the head of the bed, so follow your ophthalmology team.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 2,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18114792812248653",
+    "posted_at": "2027-01-01",
+    "posted_slot": "1000"
   },
   {
     "id": "hivpep",
