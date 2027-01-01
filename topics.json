@@ -3579,9 +3579,10 @@
     "sub": "Then surgery or radiation.",
     "caption": "Merck advises immediate MRI when available, and dexamethasone right away if compression causes deficits or pain, followed promptly by surgical decompression or radiation.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 1,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18109908077385805",
+    "posted_at": "2027-01-01",
+    "posted_slot": "0830"
   },
   {
     "id": "hyphema",
