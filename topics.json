@@ -3567,9 +3567,10 @@
     ],
     "caption": "AAFP lists these features for a simple febrile seizure. A recurrence within 24 hours makes it complex.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 0,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18123833168031153",
+    "posted_at": "2027-01-01",
+    "posted_slot": "0700"
   },
   {
     "id": "cordcomp",
