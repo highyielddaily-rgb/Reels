@@ -3642,5 +3642,470 @@
     "posted": false,
     "media_id": null,
     "posted_at": null
+  },
+  {
+    "id": "trousseau",
+    "tag": "ENDOCRINE",
+    "line": "Trousseau sign: inflate the cuff above systolic for 3 minutes and watch the hand.",
+    "sub": "Carpal spasm means low calcium.",
+    "caption": "Cuff about 20 mmHg over systolic for 3 minutes. A positive test is carpal spasm: wrist, thumb and MCP flexion with the fingers extended. It is seen with low calcium and with low magnesium.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "ottawasah",
+    "tag": "NEUROLOGY",
+    "line": "Ottawa SAH Rule: any one of six items means work up for subarachnoid hemorrhage.",
+    "sub": [
+      "Age 40+, neck pain or stiffness, witnessed LOC,",
+      "exertional onset, thunderclap, limited neck flexion."
+    ],
+    "caption": "For alert adults 15 and older with a new severe nontraumatic headache that peaks within 1 hour. Validation showed 100% sensitivity but only 15% specificity, so it rules out well and rules in poorly.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "canadiancspine",
+    "tag": "TRAUMA",
+    "line": "Canadian C-spine rule: three high risk factors mean image the neck.",
+    "sub": "Alert, stable trauma patients only.",
+    "points": [
+      [
+        "High risk",
+        "Age 65 or older, dangerous mechanism, paresthesias in the extremities"
+      ],
+      [
+        "Low risk",
+        "Simple rear end MVC, sitting in ED, ambulatory, delayed neck pain, no midline tenderness"
+      ],
+      [
+        "Then",
+        "Can rotate 45 degrees each way? No imaging"
+      ]
+    ],
+    "caption": "Any high risk factor means imaging. If none, a low risk factor lets you safely test range of motion. Able to actively rotate the neck 45 degrees left and right means no imaging.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "glasgowblatchford",
+    "tag": "GASTROENTEROLOGY",
+    "line": "Upper GI bleed with a Glasgow Blatchford score of 0 to 1? Very low risk.",
+    "sub": "Outpatient follow up is reasonable.",
+    "caption": "The ACG 2021 guideline suggests that ED patients with a score of 0 to 1 can be discharged with outpatient follow up rather than admitted. It is a conditional recommendation, so use it with clinical judgment. The score combines labs, vitals and clinical findings.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "txa",
+    "tag": "TRAUMA",
+    "line": "Bleeding trauma patient? Give tranexamic acid within 3 hours of injury.",
+    "sub": "CRASH-2.",
+    "points": [
+      [
+        "Load",
+        "1 g IV over 10 minutes"
+      ],
+      [
+        "Then",
+        "1 g infusion over 8 hours"
+      ],
+      [
+        "Timing",
+        "Within 3 hours of injury"
+      ],
+      [
+        "Caution",
+        "Later dosing seemed to raise death from bleeding"
+      ]
+    ],
+    "caption": "In CRASH-2, death from bleeding fell from 5.7% to 4.9% with tranexamic acid. Treatment given after 3 hours seemed to increase the risk of death due to bleeding.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "sglt2fournier",
+    "tag": "ENDOCRINE",
+    "line": "Perineal pain on an SGLT2 inhibitor? Think Fournier gangrene.",
+    "sub": "FDA warning, August 2018.",
+    "caption": "The FDA warned of necrotizing fasciitis of the perineum, also called Fournier gangrene, in patients taking SGLT2 inhibitors. Pain, tenderness, swelling or redness in the genitals or perineum plus fever or malaise needs urgent surgical evaluation.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "eudka",
+    "tag": "ENDOCRINE",
+    "line": "DKA with a glucose under 250? Ask about SGLT2 inhibitors.",
+    "sub": "Euglycemic DKA.",
+    "caption": "Euglycemic DKA is defined as a glucose under 250 mg/dL with severe metabolic acidosis and ketonemia. SGLT2 inhibitors can cause it directly. Do not let a modest glucose talk you out of checking ketones and the anion gap.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "cocainecp",
+    "tag": "CARDIOLOGY",
+    "line": "Cocaine chest pain: benzodiazepines and nitroglycerin first, beta blockers out.",
+    "sub": "AHA scientific statement.",
+    "points": [
+      [
+        "Give",
+        "Benzodiazepines and nitroglycerin"
+      ],
+      [
+        "Avoid",
+        "Beta blockers in the acute setting"
+      ],
+      [
+        "Consider",
+        "Phentolamine if pain persists despite nitroglycerin"
+      ],
+      [
+        "STEMI",
+        "PCI over fibrinolytics when possible"
+      ]
+    ],
+    "caption": "The AHA statement avoids beta blockers acutely because of concern for unopposed alpha stimulation. Some later retrospective data suggest they may be safe, so this remains debated.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "ten4faces",
+    "tag": "PEDIATRICS",
+    "line": "Bruise on the torso, ear or neck of a child under 4? Think abuse.",
+    "sub": "TEN-4-FACESp.",
+    "caption": "Also worry about any bruise on an infant under 5 months, or bruising of the frenulum, angle of jaw, fleshy cheek, eyelid or subconjunctiva, or a patterned bruise. One or more positive items raises the likelihood of nonaccidental trauma and should prompt evaluation.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "acutechest",
+    "tag": "HEMATOLOGY",
+    "line": "Sickle cell patient with a new infiltrate plus fever or chest symptoms? Acute chest syndrome.",
+    "sub": "A leading cause of death in sickle cell.",
+    "points": [
+      [
+        "Oxygen",
+        "If hypoxic"
+      ],
+      [
+        "Antibiotics",
+        "Cephalosporin plus a macrolide"
+      ],
+      [
+        "Lungs",
+        "Incentive spirometry"
+      ],
+      [
+        "Severe",
+        "Transfusion"
+      ]
+    ],
+    "caption": "Look for cough, wheeze, chest pain, tachypnea or hypoxia with a new infiltrate. Avoid overhydration, which can cause pulmonary edema.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "sicklepain",
+    "tag": "HEMATOLOGY",
+    "line": "Sickle cell pain crisis: treat the pain within 30 minutes of triage.",
+    "sub": "Or 60 minutes of registration.",
+    "caption": "NHLBI 2014 guidance says to start analgesia within 30 minutes of triage or 60 minutes of registration. For severe pain, rapidly give parenteral opioids and reassess and redose every 15 to 30 minutes until pain is controlled.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "idarucizumab",
+    "tag": "HEMATOLOGY",
+    "line": "Life threatening bleed on dabigatran? Idarucizumab reverses it.",
+    "sub": "The specific antidote.",
+    "caption": "Idarucizumab is a monoclonal antibody with high affinity for dabigatran. Andexanet alfa, the factor Xa inhibitor reversal agent, left the US market in December 2025, so check your local protocol for apixaban and rivaroxaban bleeds.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "cvst",
+    "tag": "NEUROLOGY",
+    "line": "Headache plus seizure in pregnancy or on OCPs? Think cerebral venous thrombosis.",
+    "sub": "MR or CT venography.",
+    "caption": "Headache is the most common symptom, and seizures and papilledema can occur. Risk factors include oral contraceptives, pregnancy and the postpartum period. Anticoagulation is the treatment, and intracerebral hemorrhage is not an absolute contraindication. LMWH is first line.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "sea",
+    "tag": "NEUROLOGY",
+    "line": "Back pain, fever, neuro deficit: the spinal epidural abscess triad.",
+    "sub": "Only 8 to 15 percent have all three.",
+    "caption": "Risk factors are diabetes, IV drug use and recent spinal procedures. ESR and CRP are usually raised. MRI with gadolinium is the first line imaging, and Staph aureus is the most common organism.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "wallenberg",
+    "tag": "NEUROLOGY",
+    "line": "Lateral medullary (Wallenberg) syndrome: face and body are crossed.",
+    "sub": "PICA or vertebral artery.",
+    "points": [
+      [
+        "Face",
+        "Same side pain and temperature loss, Horner syndrome"
+      ],
+      [
+        "Body",
+        "Opposite side pain and temperature loss"
+      ],
+      [
+        "Also",
+        "Ataxia, dysphagia, hoarseness"
+      ]
+    ],
+    "caption": "Think of it in a patient with vertigo, vomiting and dysphagia. Crossed findings point to the lateral medulla, most often from PICA or vertebral artery occlusion.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "ramsayhunt",
+    "tag": "EAR NOSE AND THROAT",
+    "line": "Ear pain, ear vesicles and a facial palsy? Ramsay Hunt syndrome.",
+    "sub": "Not Bell palsy.",
+    "caption": "VZV reactivation at the geniculate ganglion of CN VII. Treat with an antiviral (acyclovir, valacyclovir or famciclovir) plus high dose corticosteroids. Only about 70% regain normal or near normal facial function, compared with over 90% in Bell palsy.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "moe",
+    "tag": "EAR NOSE AND THROAT",
+    "line": "Older diabetic with severe ear pain and granulation tissue? Malignant otitis externa.",
+    "sub": "Pseudomonas until proven otherwise.",
+    "caption": "Granulation tissue sits at the bony cartilaginous junction of the canal. Facial nerve palsy is the most common cranial neuropathy. ESR and CRP are elevated, CT shows bony erosion and MRI shows soft tissue spread. Treat with systemic antipseudomonal antibiotics.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "ssnhl",
+    "tag": "EAR NOSE AND THROAT",
+    "line": "Sudden hearing loss over 72 hours? Get audiometry and consider steroids.",
+    "sub": "30 dB over 3 frequencies.",
+    "caption": "Sudden sensorineural hearing loss is a drop of 30 dB or more across at least 3 consecutive frequencies within 72 hours. The AAO-HNS guideline says clinicians may offer corticosteroids within 2 weeks of onset, and should not order routine head CT. MRI or ABR looks for retrocochlear causes.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "botulism",
+    "tag": "TOXICOLOGY",
+    "line": "Descending flaccid paralysis with cranial nerve findings and a clear head? Botulism.",
+    "sub": "Treat on clinical suspicion.",
+    "caption": "Cranial nerve palsies come first, with symmetric descending weakness, no sensory loss and intact cognition. Fever is rare. The CDC says to give antitoxin based on clinical findings without waiting for lab confirmation, and to call your state health department.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "lymecarditis",
+    "tag": "INFECTIOUS DISEASE",
+    "line": "Lyme carditis: PR of 300 ms or more, or high grade block, means admit and monitor.",
+    "sub": "IV ceftriaxone.",
+    "caption": "CDC defines severe disease as symptomatic first degree block with PR 300 ms or more, or second or third degree block. These patients need hospitalization for cardiac monitoring and IV antibiotics. Some need a temporary pacemaker, and most recover within 1 to 6 weeks.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "osler",
+    "tag": "CARDIOLOGY",
+    "line": "Osler nodes hurt, Janeway lesions do not.",
+    "sub": "Endocarditis skin signs.",
+    "points": [
+      [
+        "Osler",
+        "Tender nodules on finger and toe pads"
+      ],
+      [
+        "Janeway",
+        "Painless macules on palms and soles"
+      ],
+      [
+        "Cultures",
+        "3 sets from separate sites before antibiotics"
+      ]
+    ],
+    "caption": "Osler nodes are painful and Janeway lesions are painless. Draw blood cultures from separate sites before starting antibiotics in a stable patient with suspected endocarditis.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "pelvicbinder",
+    "tag": "TRAUMA",
+    "line": "Unstable pelvis? Center the binder over the greater trochanters, not the iliac crests.",
+    "sub": "Low and snug.",
+    "caption": "A binder placed at the iliac crests can leave the pelvic ring unreduced. Place it at the level of the greater trochanters, as described in the NSW ACI trauma guidance.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "openfx",
+    "tag": "ORTHOPEDICS",
+    "line": "Open fracture? Antibiotics as early as possible, ideally within 1 hour.",
+    "sub": "Grade III needs gram negative cover.",
+    "caption": "Recent studies support giving antibiotics no later than 1 hour after injury. EAST says grade III fractures need added gram negative coverage. Update tetanus, and get ortho on board for irrigation and debridement.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "neurogenicshock",
+    "tag": "TRAUMA",
+    "line": "Spinal cord injury with low BP and a slow pulse? Neurogenic shock.",
+    "sub": "Exclude bleeding first.",
+    "caption": "It is most common with injuries above T6, with hypotension and bradycardia and warm pink skin, unlike the cool pale skin of hemorrhagic shock. It is a diagnosis of exclusion in trauma. Give fluids, then a vasopressor such as norepinephrine.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "avulsedtooth",
+    "tag": "DENTAL",
+    "line": "Avulsed permanent tooth? Replant it now, holding the crown.",
+    "sub": "Never replant a baby tooth.",
+    "points": [
+      [
+        "Hold",
+        "The crown, not the root"
+      ],
+      [
+        "Dirty",
+        "Rinse gently in milk, saline or saliva"
+      ],
+      [
+        "Cannot replant",
+        "Store in milk, HBSS, saliva or saline"
+      ],
+      [
+        "Best",
+        "Replant within about 15 minutes"
+      ]
+    ],
+    "caption": "IADT guidance says replantation at the scene is best. After 60 minutes the ligament cells are likely dead, but replanting is still almost always the right call.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 5,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "takotsubo",
+    "tag": "CARDIOLOGY",
+    "line": "ST elevation after a stressful event, clean coronaries? Takotsubo.",
+    "sub": "Apical ballooning.",
+    "caption": "Mostly postmenopausal women, often after severe physical or emotional stress. It looks like an MI with ST elevation and a troponin rise, but the arteries are nonobstructed. Watch for LV outflow obstruction, cardiogenic shock and arrhythmias.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 0,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "aflutter150",
+    "tag": "CARDIOLOGY",
+    "line": "Regular narrow tachycardia stuck near 150? Think atrial flutter with 2 to 1 block.",
+    "sub": "Sawtooth in II, III, aVF.",
+    "caption": "Atrial rate is about 300 with a ventricular rate of about 150 at 2 to 1 conduction. Look for the picket fence or sawtooth pattern in the inferior leads. Ventricular rate can vary with the block ratio.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 1,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "mat",
+    "tag": "CARDIOLOGY",
+    "line": "Irregular tachycardia with 3 different P wave shapes? Multifocal atrial tachycardia.",
+    "sub": "Think COPD.",
+    "caption": "Rate over 100 with at least 3 distinct P wave morphologies. It is linked to severe COPD, hypoxia, hypercarbia, theophylline and low potassium or magnesium. Treat the underlying cause. Magnesium can help even at a normal level.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 2,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "sigvolvulus",
+    "tag": "GASTROENTEROLOGY",
+    "line": "Elderly, constipated, distended, coffee bean on X-ray? Sigmoid volvulus.",
+    "sub": "Scope first if no peritonitis.",
+    "caption": "It is typically seen in elderly and institutionalized patients. Endoscopic detorsion is an adequate, low risk first line treatment. Surgery is for peritonitis, gangrene, perforation or failed endoscopy, and recurrence is common.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 3,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
+  },
+  {
+    "id": "frostbite",
+    "tag": "ENVIRONMENTAL",
+    "line": "Frostbite: rewarm in 37 to 39 C water, and never if it could refreeze.",
+    "sub": "Wilderness Medical Society.",
+    "points": [
+      [
+        "Rewarm",
+        "37 to 39 C water, about 30 minutes"
+      ],
+      [
+        "Never",
+        "Rewarm if refreezing is possible, or rub the tissue"
+      ],
+      [
+        "Drug",
+        "Ibuprofen"
+      ],
+      [
+        "Severe",
+        "Iloprost or tPA in selected patients"
+      ]
+    ],
+    "caption": "Avoid refreezing at all costs. Iloprost is used for grade 3 to 4 frostbite, and tPA has a shorter window and is contraindicated with significant trauma.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
+    "palette": 4,
+    "posted": false,
+    "media_id": null,
+    "posted_at": null
   }
 ]
