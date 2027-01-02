@@ -628,9 +628,9 @@
       "https://raw.githubusercontent.com/highyielddaily-rgb/Reels/main/carousels/shock-types/shock-types-6.jpg",
       "https://raw.githubusercontent.com/highyielddaily-rgb/Reels/main/carousels/shock-types/shock-types-7.jpg"
     ],
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "18123645164275062",
+    "posted_at": "2027-01-02"
   },
   {
     "id": "anaphylaxis",
