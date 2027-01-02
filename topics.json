@@ -3708,9 +3708,10 @@
     "sub": "Outpatient follow up is reasonable.",
     "caption": "The ACG 2021 guideline suggests that ED patients with a score of 0 to 1 can be discharged with outpatient follow up rather than admitted. It is a conditional recommendation, so use it with clinical judgment. The score combines labs, vitals and clinical findings.\n\nEducational content only, not medical advice.\n\nWhat systems, topics, pearls & tidbits would help you? Comment below.",
     "palette": 2,
-    "posted": false,
-    "media_id": null,
-    "posted_at": null
+    "posted": true,
+    "media_id": "17998639839074461",
+    "posted_at": "2027-01-02",
+    "posted_slot": "1000"
   },
   {
     "id": "txa",
